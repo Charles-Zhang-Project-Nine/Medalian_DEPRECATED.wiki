@@ -1,1 +1,1 @@
-**cat** /cat/ [ˈkæt] *kaitə, kai5tə1* (凯特, 猫; ネコ, chatte/chat) *aft. 1873*: \<**Noun, Animal Name**\> Cat, cute object, sneaky person | Animal, Loanword
+**cat** /cat/ [ˈkæt] *kaitə, kai5tə1* (凯特, 猫; ネコ, chatte/chat) *aft. 1873CE*: \<**Noun, Animal Name**\> Cat, cute object, sneaky person | Animal, Loanword
