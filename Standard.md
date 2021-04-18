@@ -12,7 +12,7 @@ Where:
 
 1. The romanization is presented in alphabetical order. It can contain a comma-delimited list of multiple variations;
 2. Leave fields empty if not provided for the moment; Ideally, all will be filled.
-3. No internal/external page links should be used in the summary of a word to avoid confusion caused by page jumps. Additional explanations can include links to helpful pages.
+3. No internal/external page links should be used in the summary of a word to avoid confusion caused by page jumps. Additional explanations can include links to helpful pages, but should generally be avoided.
 
 Example:
 
