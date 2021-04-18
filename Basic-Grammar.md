@@ -4,6 +4,10 @@ Word order is generally free and components are indicated by optional **particle
 
 Whenever any subject or object is known to both speakers and very clear from the context it's skipped. However, **action verbs are never skipped**, even in the case of single nouns as answers to things (unless in very casual circumstances; It's regarded important as a basic form of courtesy), e.g. "What do you like?" must be answered with "(I) like Apple" or "(It/What I like) is an apple", not just "apple".
 
+**Semantics**
+
+**Adjectives** can be put after nouns and usually is, to serve as modifiers. "it" is used everywhere instead of "this" "that" etc but followed by more specific adjectives to further constraint the context (this is more efficient than Japanese version of このあのその)<sup>[discussion](https://github.com/Charles-Zhang-Project-Nine/Medalian/discussions/5)</sup>。
+
 **Punctuation**
 
 Medalian doesn't use punctuation signs as English does. Instead, certain *particles* (along with a *tone change*) are used to denote grammatical components of a sentence and its semantical value. For instance, the interrogatory particle "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement.
