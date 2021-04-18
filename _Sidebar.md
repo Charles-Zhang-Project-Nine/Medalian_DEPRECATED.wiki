@@ -4,6 +4,7 @@
   <summary>Home</summary>
 
   * [Front Page](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki)
+  * [[Alphabet and Phonetic Table]]
 </details>
 
 <details>
