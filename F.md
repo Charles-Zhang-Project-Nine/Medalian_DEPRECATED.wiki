@@ -1,0 +1,1 @@
+**fulua** /fu-lua/ [] *fulua, fu3lu5a2* (弗洛阿, 风; ) *ca. 370 KYA*: \<**Noun**\> Wind, sound of wind | Nature, Sound
