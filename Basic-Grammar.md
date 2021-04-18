@@ -12,4 +12,4 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 Medalian doesn't use punctuation signs as English does. Instead, certain *particles* (along with a *tone change*) are used to denote grammatical components of a sentence and its semantical value. For instance, the interrogatory particle "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement.
 
-"nu" (nu5) is used to pause fragments of sentences. Traditionally different sentences are separated by a **single space** and/or optionally ended with "sia" (in casual context "sia" is not necessary). In modern romanization, a **comma** is put after "nu", and a **dot** is put after the end of a sentence, along with extra space. 
+"nu" (nu3) is used to pause fragments of sentences. Traditionally different sentences are separated by a **single space** and/or optionally ended with "sia" (in casual context "sia" is not necessary). In modern romanization, a **comma** is put after "nu", and a **dot** is put after the end of a sentence, along with extra space. 
