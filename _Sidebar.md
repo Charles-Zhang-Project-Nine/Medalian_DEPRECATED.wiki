@@ -41,6 +41,6 @@
   <summary>Collection</summary>
 
   * [Basic Grammar](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Basic-Grammar)
-  * [Language Constructs](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Language-Construct)
-  * [Numbers](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Language-Construct)
+  * [Language Construct](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Language-Construct)
+  * [Number](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Language-Construct)
 </details>
