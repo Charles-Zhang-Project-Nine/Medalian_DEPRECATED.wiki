@@ -1,1 +1,11 @@
+**Word Order**
+
+Word order is generally free and components are indicated by optional **particles** but a conventional order exists as *subject + action + object*, especially in casual use this allows skipping grammatical words. 
+
+Whenever any subject or object is known to both speakers and very clear from the context it's skipped. However, **action verbs are never skipped**, even in the case of single nouns as answers to things (unless in very casual circumstances; It's regarded important as a basic form of courtesy), e.g. "What do you like?" must be answered with "(I) like Apple" or "(It/What I like) is an apple", not just "apple".
+
 **Punctuation**
+
+Medalian doesn't use punctuation signs as English does. Instead, certain *particles* are used to denote grammatical components of a sentence and its semantical value (along with a *tone change*). For instance, the interrogatory particle "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement.
+
+"ne5" is used to pause fragments of sentences. Traditionally different sentences are separated by a **single space** and/or optionally ended with "sia" (in casual context "sia" is not necessary). In modern romanization, a **comma** is put after "ne", and a **dot** is put after the end of a sentence, along with extra space. 
