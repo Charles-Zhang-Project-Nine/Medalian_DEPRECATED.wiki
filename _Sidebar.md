@@ -14,20 +14,20 @@
   * [C](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/C)
   * [D](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/D)
   * E
-  * F
+  * [F](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/F)
   * G
   * H
   * I
   * J
   * [K](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/K)
   * L
-  * M
+  * [M](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/M)
   * N
   * O
   * P
   * Q
   * R
-  * S
+  * [S](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/S)
   * T
   * U
   * V
