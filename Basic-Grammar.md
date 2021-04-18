@@ -6,7 +6,7 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 **Semantics**
 
-**Adjectives** can be put after nouns and usually is, to serve as modifiers. "it" is used everywhere instead of "this" "that" etc but followed by more specific adjectives to further constraint the context (this is more efficient than Japanese version of このあのその)<sup>[discussion](https://github.com/Charles-Zhang-Project-Nine/Medalian/discussions/5)</sup>。
+**Adjectives** can be put after nouns and usually is, to serve as modifiers. "sa" (it) is used everywhere instead of "this" (sai) "that" (sama/sane) etc but followed by more specific adjectives to further constraint the context <sup>[discussion](https://github.com/Charles-Zhang-Project-Nine/Medalian/discussions/5)</sup>.
 
 **Punctuation**
 
