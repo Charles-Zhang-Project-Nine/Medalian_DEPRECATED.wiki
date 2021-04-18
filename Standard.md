@@ -3,7 +3,7 @@
 Dictionary entries following the following basic format - this format is designed to be both readable by a human and interpretable by a program for later post-processing processes: 
 
 ```
-**Romanization** /Pronunciation/ [IPA Notation] *Medalian Latin Transcription, Medalian Tone Map* (Chinese Pronunciation, Chinese Transcription; Transcription in Japanese and other languages): \<**Formal Vocabulary Category**\> Root word meaning, derived contextual meanings... | Word Labels
+**Romanization** /Pronunciation/ [IPA Notation] *Medalian Latin Transcription, Medalian Tone Map* (Chinese Pronunciation, Chinese Transcription; Transcription in Japanese and other languages) *Circulation Time*: \<**Formal Vocabulary Category**\> Root word meaning, derived contextual meanings... | Word Labels
 
 &nbsp;&nbsp;&nbsp;&nbsp;Indented paragraphs for further comments.
 ```
@@ -17,7 +17,7 @@ Where:
 Example:
 
 ```
-**Kaii, Kai** /K-eye/ [ˈkaɪ] *Kai, Kai4* (开, 卡艾): \<**Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
+**Kaii, Kai** /K-eye/ [ˈkaɪ] *Kai, Kai4* (开, 卡艾) *ca. 390KYA*: \<**Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
 
 &nbsp;&nbsp;&nbsp;&nbsp;The planet of Yei has two moons and an ice belt.
 ```
@@ -25,6 +25,6 @@ Example:
 <!--Copy exact code from above-->
 Which will appear as the following:
 
-**Kaii, Kai** /K-eye/ [ˈkaɪ] *Kai, Kai4* (开, 卡艾): \<**Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
+**Kaii, Kai** /K-eye/ [ˈkaɪ] *Kai, Kai4* (开, 卡艾) *ca. 390KYA*: \<**Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
 
 &nbsp;&nbsp;&nbsp;&nbsp;The planet of Yei has two moons and an ice belt.
