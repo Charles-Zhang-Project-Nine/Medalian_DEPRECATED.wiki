@@ -3,7 +3,7 @@
 <details>
   <summary>Home</summary>
 
-  * [Home](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki)
+  * [Front Page](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki)
 </details>
 
 <details>
