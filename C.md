@@ -3,3 +3,5 @@
 **chura** /chu-ra/ [] *chura, chu3ra1* (门;) *ca. 370 KYA*: \<**Noun**\> Door, gate | Object
 
 &nbsp;&nbsp;&nbsp;&nbsp;Also see **tutea**.
+
+**ciskou** /cis-kou/ [] *siskou, si5s1kou5* (西斯科, 鞋子; ) *ca. 370 KYA*: \<**Noun**\> shoe | Object, Daily, Garment
