@@ -1,4 +1,10 @@
-* Home
+## Table of Contents
+
+<details>
+  <summary>Home</summary>
+
+  * Home
+</details>
 
 <details>
   <summary>Vocabulary</summary>
