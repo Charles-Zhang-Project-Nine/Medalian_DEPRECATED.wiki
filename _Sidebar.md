@@ -9,10 +9,10 @@
 <details>
   <summary>Vocabulary</summary>
 
-  * A
-  * B
-  * C
-  * D
+  * [A](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/A)
+  * [B](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/B)
+  * [C](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/C)
+  * [D](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/D)
   * E
   * F
   * G
