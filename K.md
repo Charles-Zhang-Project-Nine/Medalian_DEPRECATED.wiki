@@ -1,0 +1,3 @@
+**Kaii, Kai** /K-eye/ [ˈkaɪ] *Kai, Kai4* (开, 卡艾): \<**Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
+
+&nbsp;&nbsp;&nbsp;&nbsp;The planet of Yei has two moons and an ice belt.
