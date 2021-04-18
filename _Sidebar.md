@@ -28,11 +28,19 @@
   * Q
   * R
   * [S](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/S)
-  * T
+  * [T](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/T)
   * U
   * V
   * W
   * X
   * Y
   * Z
+</details>
+
+<details>
+  <summary>Collection</summary>
+
+  * [Basic Grammar](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Basic-Grammar)
+  * [Language Constructs](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Language-Construct)
+  * [Numbers](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/Language-Construct)
 </details>
