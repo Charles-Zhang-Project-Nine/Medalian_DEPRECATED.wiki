@@ -1,0 +1,1 @@
+**ciskou** /cis-kou/ [] *siskou, si5s1kou5* (西斯科, 鞋子; ) *ca. 370 KYA*: \<**Noun**\> shoe | Object, Daily, Garment
