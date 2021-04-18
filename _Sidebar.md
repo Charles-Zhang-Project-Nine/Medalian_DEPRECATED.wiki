@@ -19,7 +19,7 @@
   * H
   * I
   * J
-  * K
+  * [K](https://github.com/Charles-Zhang-Project-Nine/Medalian/wiki/K)
   * L
   * M
   * N
