@@ -1,3 +1,7 @@
 **maize** /may-the/ [] *mezi, me5zi1, meiz* (玫孜, 桌; ) *ca. 370 KYA*: \<**Noun**\> Table | Object, Daily
 
 **mei** /may/ [ˈmeɪ] *mei5* (昧; ) *ca. 370 KYA*: \<**Noun, Name**\> Name of the star of Kai's solar system. | Astronomical Object, Astronomy
+
+**Mochi** /mao-chi/ [ˈmɔˌtʃi] *mochi, mo4chi1* (莫奇; ) *ca. 370 KYA*: \<**Noun, Name**\> Cat-like creature in ancient Northern mythology | Name, Mythology
+
+&nbsp;&nbsp;&nbsp;&nbsp;The tale of Mochi was mentioned in the tales of many classical Northern nations and was later incorporated into Straphios tales and after the Great Era into Medalian legends during The Second Conquer.
