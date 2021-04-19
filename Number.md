@@ -1,6 +1,6 @@
 **Overview**
 
-Medalian people use a hexadecimal numbering system just like ours. Here are the 10 basic digits: angna (ouna) (0), una (1), funa (2), ina (3), ena (4), pena (5), kana (6), nana (7), ana (8), chuna (9). For larger numbers, names are available: hikuna (hykuna) (10), seina (100), mantona (1000), dgiena (5000), butsuna (10000), shana (10^5), buna (10^6), lipuna (lypuna) (10^7), hana (10^8), hanna (10^9). For smaller numbers, names are available: piuna (puna) (0.1).
+Medalian people use a hexadecimal numbering system just like ours. Here are the 10 basic digits: **angna** (ouna) (0), **una** (1), **funa** (2), **ina** (3), **ena** (4), **pena** (5), **kana** (6), **nana** (7), **ana** (8), **chuna** (9). For larger numbers, names are available: **hikuna** (hykuna) (10), **seina** (100), **mantona** (1000), **dgiena** (5000), **butsuna** (10000), **shana** (10^5), **buna** (10^6), **lipuna** (lypuna) (10^7), **hana** (10^8), **hanna** (10^9). For smaller numbers, names are available: **piuna** (puna) (0.1).
 
 **10 Basic Digits**
 
