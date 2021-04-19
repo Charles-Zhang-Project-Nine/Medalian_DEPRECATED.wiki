@@ -6,6 +6,6 @@
 
 **sane** /sa-ne/ [] *sane, sa1ne4* (撒那, 那个; ) *ca. 370 KYA*: \<**Pronoun**\> That (near the listener) | Grammar
 
-**si** /si/ [] *si, si4* (; ) *ca. 370 KYA*: \<**Particle**\> Interrogatory particle, used to mark a sentence as a question | Grammar
+**si** /si/ [] *si, si4* (; ) *ca. 350 KYA*: \<**Particle**\> Interrogatory particle, used to mark a sentence as a question | Grammar
 
-**sya** /sya/ [] *sia, si5a1* (; ) *ca. 370 KYA*: \<**Particle**\> Used to mark the end of a sentence | Grammar
+**sya** /sya/ [] *sia, si5a1* (; ) *ca. 350 KYA*: \<**Particle**\> Used to mark the end of a sentence | Grammar
