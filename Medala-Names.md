@@ -31,8 +31,8 @@ Here are some well-known inherited names from influential families:
 | Osawa | | | |
 | Rui | | | |
 | Uhan | | | |
-| Urentha | | | |
-| Urina | | | |
+| Wrentha (Urentha) | | | |
+| Wryna (Urina) | | | |
 | Yei | | | |
 
 ### First Names (Otria)
