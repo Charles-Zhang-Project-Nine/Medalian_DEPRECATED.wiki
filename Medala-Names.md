@@ -26,10 +26,13 @@ Here are some well-known inherited names from influential families:
 | Kai | | | |
 | Kaiyo | | | |
 | Melo | | | |
+| Mudi | | | |
 | Ora | As in "ori", elegance | The first generation of modern Medala Queen. | |
 | Osawa | | | |
 | Rui | | | |
 | Uhan | | | |
+| Urentha | | | |
+| Urina | | | |
 | Yei | | | |
 
 ### First Names (Otria)
