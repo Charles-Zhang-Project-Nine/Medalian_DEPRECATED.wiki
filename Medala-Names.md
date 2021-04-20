@@ -36,3 +36,6 @@ Here are some well-known inherited names from influential families:
 | Yei | | | |
 
 ### First Names (Otria)
+
+* Banshu
+* Onzi
