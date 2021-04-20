@@ -1,0 +1,1 @@
+**borosa** /bou-rou-sa/ [] *borosa, bo2ro1sa4* (波罗萨, 容器; 容器) *ca. 365 KYA*: \<**Noun**\> Vessel | Object, Daily, Tool
