@@ -1,10 +1,14 @@
 ## B
 
+book. [Noun] hrusama
+
 building. [Noun] meiya, weka
 
 ## C
 
 cold. [Adjective] freti
+
+collection. [Noun] sema
 
 ## F
 
