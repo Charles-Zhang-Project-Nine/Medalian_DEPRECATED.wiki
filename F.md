@@ -1,4 +1,4 @@
-**frika** /fri-ka/ [] *frika, fri3ka2* (弗里卡, 政府; ) *ca. 350 KYA*: \<**Noun**\> Government | Organization, Name, Civil
+**frika** /fri-ka/ [] *frika, fri3ka2, freka* (弗里卡, 政府; ) *ca. 350 KYA*: \<**Noun**\> Government | Organization, Name, Civil
 
 &nbsp;&nbsp;&nbsp;&nbsp;"Cold building".
 
