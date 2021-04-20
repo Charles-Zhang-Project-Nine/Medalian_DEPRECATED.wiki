@@ -6,6 +6,8 @@ Dictionary entries following the following basic format - this format is designe
 **Romanization** /Pronunciation/ [IPA Notation] *Medalian Latin Transcription, Medalian Tone Map, Dialects* (Chinese Pronunciation, Chinese Transcription; Transcription in Japanese and other languages) *Circulation Time*: \<**Formal Vocabulary Category**\> Root word meaning, derived contextual meanings... | Word Labels
 
 &nbsp;&nbsp;&nbsp;&nbsp;Indented paragraphs for further comments.
+
+&nbsp;&nbsp;&nbsp;&nbsp;E. Usage examples.
 ```
 
 Where:
