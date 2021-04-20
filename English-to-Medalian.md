@@ -12,7 +12,7 @@ family. [Noun] semola
 
 ## G
 
-government. [Noun] freka
+government. [Noun] frika, freka
 
 group. [Noun] sema
 
