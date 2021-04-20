@@ -6,10 +6,30 @@ Medala people can have many names (kənia) for different circumstances and when 
 
 Here are some well-known inherited names from influential families:
 
-| Name | Meaning | Origin |
-| --- | --- | --- |
-| Eks (ekəsi) | | |
-| Ora | As in "ori", | The first generation of modern Medala Queen |
-| Osawa | | |
+| Name | Meaning | Origin | Notes |
+| --- | --- | --- | --- |
+| Afiles | | | | 
+| Amila | | | |
+| Amilo | | | |
+| Bando | | | |
+| Brujin | | | |
+| Busho | | | |
+| Cioi | | | |
+| Cero | | | |
+| Chan | | | |
+| Chani | | | |
+| Dəxin | | | |
+| Ein | | | |
+| Eks (ekəsi) | | | |
+| Falin | | | |
+| Gruk | Nobility | | The name later becomes an inspiration for Kruk. |
+| Kai | | | |
+| Kaiyo | | | |
+| Melo | | | |
+| Ora | As in "ori", | The first generation of modern Medala Queen | |
+| Osawa | | | |
+| Rui | | | |
+| Uhan | | | |
+| Yei | | | |
 
 ### First Names (otria)
