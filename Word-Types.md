@@ -29,4 +29,4 @@ Some useful tips from and an English speaker's point of view:
 1. **Passive voice** is represented through the use of "**hyu**" and "**imeni**";
 2. **Present progressive tense** is represented through the use of "**sen**";
 
-Example: *Onzi wa Yaci nawa sen hyu zanshu*./*Onzi sen hyu zanshu imeni Yaci*.
+Example: *Onzi wa Yaci nawa sen hyu zanshu*./*Onzi sen hyu zanshu imeni Yaci*./*Yaci (tau) sen zanshu Onzi*.
