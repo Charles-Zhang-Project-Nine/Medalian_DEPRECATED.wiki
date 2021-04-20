@@ -48,7 +48,9 @@ Medalian people use a hexadecimal numbering system just like ours. Here are the 
 
 ## Number Usage
 
-Unless a number is enunciated individually, whenever a number is used to describe the quantity of something, a classifier must be put before the noun it describes. A special case is **noun declension** - by removing "a" and add "-i" one converts the word into an adjective and can skip using a quantifier. Though this is less formal. For instance, to say "an apple" one can use either "*uni aipou*" or "*una o ti aipou*", 
+Unless a number is enunciated individually, whenever a number is used to describe the quantity of something, a classifier must be put before the noun it describes. A special case is **noun declension** - by removing "a" and add "-i" one converts the word into an adjective and can skip using a quantifier. Though this is less formal. For instance, to say "an apple" one can use either "*uni aipou*" or "*una o ti aipou*". 
+
+Numbers and quantifiers are not needed if a noun follows a verb directly.
 
 **Common Classifiers**
 
