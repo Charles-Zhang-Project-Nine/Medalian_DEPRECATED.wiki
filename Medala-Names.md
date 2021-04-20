@@ -32,4 +32,4 @@ Here are some well-known inherited names from influential families:
 | Uhan | | | |
 | Yei | | | |
 
-### First Names (otria)
+### First Names (Otria)
