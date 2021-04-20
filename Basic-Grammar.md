@@ -1,14 +1,24 @@
-**Word Order**
+## Word Order
 
 Word order is generally free and components are indicated by optional **particles** but a conventional order exists as *subject + action + object*, especially in casual use this allows skipping grammatical words. 
 
 Whenever any subject or object is known to both speakers and very clear from the context it's skipped. However, **action verbs are never skipped**, even in the case of single nouns as answers to things (unless in very casual circumstances; It's regarded important as a basic form of courtesy), e.g. "What do you like?" must be answered with "(I) like Apple" or "(It/What I like) is an apple", not just "apple".
 
-**Semantics**
+## Syntaxes
 
 **Adjectives** can be put after nouns and usually is, to serve as modifiers. "sa" (it) is used everywhere instead of "this" (sai) "that" (sama/sane) etc but followed by more specific adjectives to further constraint the context <sup>[discussion](https://github.com/Charles-Zhang-Project-Nine/Medalian/discussions/5)</sup>.
 
-**Punctuation**
+## Noun Declensions
+
+## Verb Conjugations
+
+## Adjective Inflections
+
+## Semantics and Part of Speech
+
+**Particles** and **prepositions** are used to modify the semantics of words. This is especially true for verbs - the Medalian language tends to use prepositional words (or *prefixes*) to achieve similar effects that would otherwise require verb conjugation in languages like English and Japanese.
+
+## Punctuation
 
 Medalian doesn't use punctuation signs as English does. Instead, certain *particles* (along with a *tone change*) are used to denote grammatical components of a sentence and its semantical value. For instance, the interrogatory particle "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement.
 
