@@ -7,7 +7,7 @@ Dictionary entries following the following basic format - this format is designe
 
 &nbsp;&nbsp;&nbsp;&nbsp;Indented paragraphs for further comments.
 
-&nbsp;&nbsp;&nbsp;&nbsp;E. Usage examples.
+&nbsp;&nbsp;&nbsp;&nbsp;E.g. Usage examples.
 ```
 
 Where:
