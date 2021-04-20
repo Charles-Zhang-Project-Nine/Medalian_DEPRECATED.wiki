@@ -8,11 +8,15 @@ cold. [Adjective] freti
 
 ## F
 
-family. [Noun] 
+family. [Noun] semola
 
 ## G
 
 government. [Noun] freka
+
+group. [Noun] sema
+
+grouped. [Adjective] semi
 
 ## H
 
@@ -24,4 +28,12 @@ I. [Noun, Pronoun] da
 
 ## N
 
-name. [Noun] ia, kənia, nomnia
+name. [Noun] ia, kənia, nomnia, semolaia, otria
+
+## P
+
+people. [Noun] medala (Medalian people)
+
+## T
+
+together. [Adjective] semoi
