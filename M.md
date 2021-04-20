@@ -10,6 +10,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;The tale of Mochi was mentioned in the tales of many classical Northern nations and was later incorporated into Straphios tales and after the Great Era into Medalian legends during The Second Conquer.
 
+**mona**
+
 **modaylan** /mo-dei-lan/ [] *modeilan, mo3dei1lan1* (末得伦; ) *ca. 320 KYA*: \<**Noun, Name**\> A cat-like creature seen on Kai. | Name, Animal
 
 &nbsp;&nbsp;&nbsp;&nbsp;God created Yei, then populated Kaii as its sibling.
