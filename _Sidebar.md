@@ -44,6 +44,7 @@
   <summary>Collection</summary>
 
   * [[Basic Grammar]]
+  * [[Word Types]]
   * [[Language Construct]]
   * [[Number]]
   * [[Medala Names]]
