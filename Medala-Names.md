@@ -38,5 +38,6 @@ Here are some well-known inherited names from influential families:
 ### First Names (Otria)
 
 * Banshu
-* Ciyi
+* Cibu
 * Onzi
+* Yaci
