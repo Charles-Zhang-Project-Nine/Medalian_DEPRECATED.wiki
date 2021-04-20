@@ -45,4 +45,5 @@
   * [[Basic Grammar]]
   * [[Language Construct]]
   * [[Number]]
+  * [[Medala Names]]
 </details>
