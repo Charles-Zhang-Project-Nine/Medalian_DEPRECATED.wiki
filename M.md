@@ -1,5 +1,9 @@
 **maize** /may-the/ [] *mezi, me5zi1, meiz* (玫孜, 桌; ) *ca. 370 KYA*: \<**Noun**\> Table | Object, Daily
 
+**Manbula** /man-byu-la/ [] *manbula, man3bu1la1* (曼布拉;) *ca. 315 KYA*: \<**Noun, Name**\> The Sacred Vessel of Manbula | Name, Religion, Mythology
+
+&nbsp;&nbsp;&nbsp;&nbsp;Also see **borosa ti manbula**.
+
 **mei** /may/ [ˈmeɪ] *mei5* (昧; ) *ca. 370 KYA*: \<**Noun, Name**\> Name of the star of Kai's solar system. | Astronomical Object, Astronomy
 
 **Mochi** /mao-chi/ [ˈmɔˌtʃi] *mochi, mo4chi1* (莫奇; ) *ca. 370 KYA*: \<**Noun, Name**\> Cat-like (modeilan) creature in ancient Northern mythology | Name, Mythology
