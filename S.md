@@ -12,7 +12,9 @@ sainto
 
 &nbsp;&nbsp;&nbsp;&nbsp;This word is not used when express the meaning of "name" someone.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Sheda Banshu. Call me Banshu.
+&nbsp;&nbsp;&nbsp;&nbsp; Ex. Sheda Banshu. (You can) call me Banshu.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Ex. Sheda Banshu umai. Call me Banshu! (Command Form)
 
 **si** /si/ [] *si, si4* (; ) *ca. 350 KYA*: \<**Particle**\> Interrogatory particle, used to mark a sentence as a question | Grammar
 
