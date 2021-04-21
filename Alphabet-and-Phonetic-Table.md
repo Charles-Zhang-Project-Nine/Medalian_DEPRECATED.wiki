@@ -2,8 +2,10 @@
 
 | Romanization | Syllable | Pronunciation |
 | --- | --- | --- |
+| an | η | |
+| ε | ε | |
 | m | m | /m/ |
-| ei | \2 | /eɪ/ |
+| ei | ζ | /eɪ/ |
 
 # Consonants
 
