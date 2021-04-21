@@ -3,7 +3,7 @@
 | Romanization | Syllable | Pronunciation |
 | --- | --- | --- |
 | an | η | |
-| ε | ε | |
+| ε | ε/ə | |
 | m | m | /m/ |
 | ei | ζ | /eɪ/ |
 
