@@ -1,6 +1,6 @@
 **Ye** /ye/ [ˈjɛ] *yei5* (叶) *ca. 305 KYA*: \<**Noun, Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
 
-&nbsp;&nbsp;&nbsp;&nbsp;The planet of Yei has two moons and an ice belt.
+&nbsp;&nbsp;&nbsp;&nbsp;The planet of Kai has two moons and an ice belt.
 
 **yeyi** /ye-i/ [] *yei3i1* (基础的) *ca. 320 KYA*: \<**Adjective**\> Fundamental, grounded, ground-based. | Daily, Structural, Material
 
