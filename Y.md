@@ -1,4 +1,4 @@
-**Ye** /ye/ [ˈjɛ] *yei5* (叶) *ca. 305 KYA*: \<**Noun, Name**\> Name of the home planet for Medala. | Astronomical Object, Planet System, Planet
+**Ye** /ye/ [ˈjɛ] *yei5* (叶) *ca. 305 KYA*: \<**Noun, Name**\> Name of the smaller moon of Yei. | Moon, Astronomical Object, Planet System
 
 &nbsp;&nbsp;&nbsp;&nbsp;The planet of Yei has two moons and an ice belt.
 
