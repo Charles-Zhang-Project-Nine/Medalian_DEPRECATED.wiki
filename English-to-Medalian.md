@@ -30,6 +30,10 @@ house. [Noun] weka
 
 I. [Noun, Pronoun] da
 
+## L
+
+L. [Verb] dailu
+
 ## N
 
 name. [Noun] ia, kənia, nomnia, semolaia, otria
