@@ -20,6 +20,10 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 **Particles** and **prepositions** are used to modify the semantics of words. This is especially true for verbs - the Medalian language tends to use prepositional words (or *prefixes*) to achieve similar effects that would otherwise require verb conjugation in languages like English and Japanese.
 
+## Conjunctions
+
+Several commonly used conjunctions: cui (because), shikata (so), unia (in addition, also, secondly, what's more), umima (furthermore, moreover, similarly), umie (again, and, also), kanta (besides), zogən (next), tuoka (finally), hanggo (but).
+
 ## Punctuation
 
 Medalian doesn't use punctuation signs as English does. Instead, certain *particles* (along with a *tone change*) are used to denote grammatical components of a sentence and its semantical value. For instance, the interrogatory particle "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement. In addition, umai (instead of "sia" or "si") can be used to express "command form" (like imperative sentence in English).
