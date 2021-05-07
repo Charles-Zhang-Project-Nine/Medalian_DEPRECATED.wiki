@@ -43,6 +43,6 @@ Some examples of first names:
 
 * Banshu
 * Cibu
-* Eyo
+* Eyou
 * Onzi
 * Yaci
