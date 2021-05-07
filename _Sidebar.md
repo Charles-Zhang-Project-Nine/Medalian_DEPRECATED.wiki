@@ -38,6 +38,7 @@
   * [[Z]]
   * [[Medalian to English]]
   * [[English to Medalian]]
+  * [[Medalian Solar System]]
 </details>
 
 <details>
