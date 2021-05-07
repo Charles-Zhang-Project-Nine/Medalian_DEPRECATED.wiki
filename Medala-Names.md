@@ -21,7 +21,7 @@ Here are some well-known inherited names from influential families:
 | Dəxin | | | |
 | Ein | | | |
 | Eks (ekəsi) | | | |
-| Falin | | | |
+| Falin | | | Konralika "Imperial Court of Nations"　|
 | Gruk | Nobility | | The name later becomes an inspiration for Kruk. |
 | Kai | | | |
 | Kaiyo | | | |
