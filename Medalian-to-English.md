@@ -1,2 +1,3 @@
 nu: Punctuation.
 
+kor: 
