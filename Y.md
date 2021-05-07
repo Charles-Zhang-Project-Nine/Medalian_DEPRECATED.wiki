@@ -2,6 +2,4 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;The planet of Kai has two moons and an ice belt.
 
-**yeyi** /ye-i/ [] *yei3i1* (基础的) *ca. 320 KYA*: \<**Adjective**\> Fundamental, grounded, ground-based. | Daily, Structural, Material
-
-**yeya** /ye-ya/ [] *yei3ya1* (大地，地面) *ca. 320 KYA*: \<**Noun**\> Ground, ground surface, soil. | Daily, Material, Object
+**yeya** /ye-i/ [] *yei3i1* (基础的) *ca. 320 KYA*: \<**Adjective**\> Marble, spherical object, small and rounded object. | Daily, Material, Object
