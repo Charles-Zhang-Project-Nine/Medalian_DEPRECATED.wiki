@@ -39,7 +39,13 @@
   * [[Z]]
   * [[Medalian to English]]
   * [[English to Medalian]]
+</details>
+
+<details>
+  <summary>Topic</summary>
+
   * [[Medalian Solar System]]
+  * [[Nations of Kai]]
 </details>
 
 <details>
