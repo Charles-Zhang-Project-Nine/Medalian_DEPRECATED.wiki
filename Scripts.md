@@ -1,0 +1,1 @@
+The (current implementation of) Medalian script contains two parts: the "changes" representing vowels, and the "marks" representing consonants.
