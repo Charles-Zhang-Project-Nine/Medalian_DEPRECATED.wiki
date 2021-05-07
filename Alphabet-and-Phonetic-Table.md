@@ -11,8 +11,8 @@
 
 | Romanization | Syllable | Pronunciation |
 | --- | --- | --- |
-| git status | List all new or modified files | |
-| git diff | Show file differences that haven't been staged | |
+| sh |  | |
+| xi | x | |
 
 # Special Distinctions
 
