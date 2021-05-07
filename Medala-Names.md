@@ -1,10 +1,12 @@
 ## Overview
 
-Medala people can have many names (kənia) for different circumstances and when with different people. A government registered name is known as "**nomnia**" or "**freka ia**". Inherited names or "family names" are known as "**semolaia**". A friendly name is used in close groups, and is known as "**otria**".
+Medala people can have many names (kənia) for different circumstances and when with different people. A government registered name is usually known as "**nomnia**" or "**freka ia**". Inherited names or "family names" are known as "**semolaia**". A friendly name is used in close groups, and is known as "**otria**".
+
+Due to the very diverse races and identities across **Sufansa Ti Medala** (The Club of Medala), there are many different ways how names are given and ordered.
 
 ### Inherited Names
 
-Here are some well-known inherited names from influential families:
+Here are some well-known inherited "*key names*" (family names, root names, royal names) from influential families, depending on culture, first names may be written before or after those key names:
 
 | Name | Meaning | Origin | Notes |
 | --- | --- | --- | --- |
@@ -36,6 +38,8 @@ Here are some well-known inherited names from influential families:
 | Yei | | | |
 
 ### First Names (Otria)
+
+Some examples of first names:
 
 * Banshu
 * Cibu
