@@ -1,4 +1,10 @@
+## A
+
+age. [Noun] muda
+
 ## B
+
+before. [Preposition] ani- (Adj.)
 
 book. [Noun] hrusama
 
@@ -37,6 +43,8 @@ L. [Verb] dailu
 ## N
 
 name. [Noun] ia, kənia, nomnia, semolaia, otria
+
+new. [Adjective] lai
 
 ## P
 
