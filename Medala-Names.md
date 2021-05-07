@@ -4,7 +4,7 @@ Medala people can have many names (kənia) for different circumstances and when 
 
 Due to the very diverse races and identities across **Sufansa Ti Medala** (The Club of Medala), there are many different ways how names are given and ordered.
 
-### Inherited Names
+### Inherited Names / Key Names (Semolaia)
 
 Here are some well-known inherited "*key names*" (family names, root names, royal names) from influential families, depending on culture, first names may be written before or after those key names:
 
@@ -29,7 +29,7 @@ Here are some well-known inherited "*key names*" (family names, root names, roya
 | Kaiyo | | | |
 | Melo | | | |
 | Mudi | | | |
-| Ora | As in "ori", elegance | The first generation of modern Medala Queen. | |
+| Ora | As in "ori", elegance | The first generation of modern Medala Queen. | Keyname for later Queen inheritage. |
 | Osawa | | | |
 | Rui | | | |
 | Uhan | | | |
