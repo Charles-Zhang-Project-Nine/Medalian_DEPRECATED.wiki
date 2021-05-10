@@ -1,28 +1,28 @@
-## Word Order
+# Word Order
 
 Word order is generally free and components are indicated by optional **particles** but a conventional order exists as *subject + action + object*, especially in casual use this allows skipping grammatical words. 
 
 Whenever any subject or object is known to both speakers and very clear from the context it's skipped. However, **action verbs are never skipped**, even in the case of single nouns as answers to things (unless in very casual circumstances; It's regarded important as a basic form of courtesy), e.g. "What do you like?" must be answered with "(I) like Apple" or "(It/What I like) is an apple", not just "apple".
 
-## Sentence Structure
+# Sentence Structure
 
-## Syntaxes
+# Syntaxes
 
 **Adjectives** can be put after nouns and usually is, to serve as modifiers. "sa" (it) is used everywhere instead of "this" (sai) "that" (sama/sane) etc but followed by more specific adjectives to further constraint the context <sup>[discussion](https://github.com/Charles-Zhang-Project-Nine/Medalian/discussions/5)</sup>.
 
-## Noun Declensions
+# Noun Declensions
 
-## Verb Conjugations
+# Verb Conjugations
 
-## Adjective Inflections
+# Adjective Inflections
 
-## Semantics and Part of Speech
+# Semantics and Part of Speech
 
 **Particles** and **prepositions** are used to modify the semantics of words. This is especially true for verbs - the Medalian language tends to use prepositional words (or *prefixes*) to achieve similar effects that would otherwise require verb conjugation in languages like English and Japanese.
 
-## Conjunctions
+# Conjunctions
 
-Conjuction is a part of speech that can be used to connect **words**, **phrases**, or **clauses** to express a variety of relationships and meanings. In addition, "**discourse marker**" are used to call conjunctions that join sentences together. In Medalian conjunctions can be either a single word or a phrase or certain [[sentence structures|Common Sentence Structures]]. Some adverbs serve similar functions as conjunctions so they are included here as well.
+Conjunction is a part of speech that can be used to connect **words**, **phrases**, or **clauses** to express a variety of relationships and meanings. In addition, "**discourse marker**" are used to call conjunctions that join sentences together. In Medalian conjunctions can be either a single word or a phrase or certain [[sentence structures|Common Sentence Structures]]. Some adverbs serve similar functions as conjunctions so they are included here as well.
 
 There are tens of thousands of words in Medalian but there are only a few commonly used conjunctions. The other forms of more exotic forms of conjunctions are seen in various literature work and historical documents written in Medalian.
 
@@ -43,10 +43,12 @@ Several commonly used conjunctions: cui (because), shikata (so), umima (furtherm
 （10）表示解释说明的过渡词：for example，in fact，in this case，for actually， for instance等。
 （11）表示总结的过渡词：in a word，above all,，all in all，finally，at last，in conclusion，as I have shown，in another word，in brief，in short，in general，on the whole，as has been stated，last but not least,in addition等。
 
-## Punctuation
+# Punctuation
 
-Medalian doesn't use punctuation signs as English does. Instead, certain *particles* (along with a *tone change*) are used to denote grammatical components of a sentence and its semantical value. For instance, the interrogatory particle "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement. In addition, umai (instead of "sia" or "si") can be used to express "command form" (like imperative sentence in English).
+Medalian scripts typically don't use punctuation signs as English does. Instead, certain *particles* (along with a *tone change*) are used to denote grammatical components of a sentence and its semantical value. For instance, the **interrogatory particle** "si4" is used to indicate a question, while the particle "sia" indicates the ending of a normal statement. In addition, *umai* (instead of "sia" or "si") can be used to express "command form" (like an imperative sentence in English).
 
 "nu" (nu3) is used to pause fragments of sentences. Traditionally different sentences are separated by a **single space** and/or optionally ended with "sia" (in casual context "sia" is not necessary). In modern romanization, a **comma** is put after "nu", and a **dot** is put after the end of a sentence, along with extra space. 
 
 "siado" (si1a5do1) can be used in place of "sia" to express a *mildly surprised* tone.
+
+However, in the Romanized form of Medalian, one can freely use typical English punctuations to format sentences.
