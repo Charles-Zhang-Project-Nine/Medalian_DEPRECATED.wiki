@@ -48,6 +48,10 @@ name. [Noun] ia, kənia, nomnia, semolaia, otria
 
 new. [Adjective] lai
 
+## O
+
+open. [Verb] muka (open doors, containers, etc.), nime (open books)
+
 ## P
 
 people. [Noun] medala (Medalian people)
