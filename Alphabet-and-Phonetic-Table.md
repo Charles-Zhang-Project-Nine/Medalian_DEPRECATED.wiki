@@ -10,7 +10,7 @@
 | i | i | | As in "s/ea/" |
 | m | m | /m/ | |
 | o | o | | As in "/o/pen" |
-| ou | Ö | | As in "/oh/" |
+| ou | ö | /ø/ or /œ/ | As in "/oh/" |
 | u | u | | As in "c/oo/l" |
 
 # Consonants
