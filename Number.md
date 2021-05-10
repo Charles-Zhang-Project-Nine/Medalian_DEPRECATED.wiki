@@ -64,4 +64,4 @@ Numbers and quantifiers are not needed if a noun follows a verb directly.
 
 When a number is used to express orders, or constituting numbers in a sequence, e.g. first, second, third... We can simply add *-ni* to it.
 
-For example: 
+For example: *Unani, muka furidgi; .. .. aipou*. First, open the fridge, then take the apple out.
