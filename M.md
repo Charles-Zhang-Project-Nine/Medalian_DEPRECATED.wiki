@@ -4,9 +4,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Also see **borosa ti manbula**.
 
-**mei** /may/ [ˈmeɪ] *mei5* (昧; ) *ca. 370 KYA*: \<**Noun, Name**\> Name of the star of Kai's solar system. | Astronomical Object, Astronomy
+**Medala** // [] *medala, me5da2la1, me5də3la1, mə1da3la1* (美达拉, 麦达拉; ) *ca. 450 KYA*: \<**Noun**\> Name for the "Medala" identity for people originating from Kai. | Name, Anthropology
 
-Medala: 美达拉, 麦达拉
+**mei** /may/ [ˈmeɪ] *mei5* (昧; ) *ca. 370 KYA*: \<**Noun, Name**\> Name of the star of Kai's solar system. | Astronomical Object, Astronomy
 
 **Mochi** /mao-chi/ [ˈmɔˌtʃi] *mochi, mo4chi1* (莫奇; ) *ca. 370 KYA*: \<**Noun, Name**\> Cat-like (modeilan) creature in ancient Northern mythology | Name, Mythology
 
