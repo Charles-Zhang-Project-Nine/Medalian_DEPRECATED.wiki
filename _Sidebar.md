@@ -37,8 +37,8 @@
   * [[X]]
   * [[Y]]
   * [[Z]]
-  * [[Medalian to English]]
   * [[English to Medalian]]
+  * [[Medalian to English]]
 </details>
 
 <details>
