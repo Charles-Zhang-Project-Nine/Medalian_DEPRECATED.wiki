@@ -22,7 +22,26 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 ## Conjunctions
 
-Several commonly used conjunctions: cui (because), shikata (so), unia (in addition, also, secondly, what's more), umima (furthermore, moreover, similarly), umie (again, and, also), kanta (besides), zogən (next), tuoka (finally), hanggo (but).
+Conjuction is a part of speech that can be used to connect **words**, **phrases**, or **clauses** to express a variety of relationships and meanings. In addition, "**discourse marker**" are used to call conjunctions that join sentences together. In Medalian conjunctions can be either a single word or a phrase or certain [[sentence structures|Common Sentence Structures]]. Some adverbs serve similar functions as conjunctions so they are included here as well.
+
+There are tens of thousands of words in Medalian but there are only a few commonly used conjunctions. The other forms of more exotic forms of conjunctions are seen in various literature work and historical documents written in Medalian.
+
+<!--
+Several commonly used conjunctions: cui (because), shikata (so), umima (furthermore, moreover, similarly), umie (again, and, also), kanta (besides), zogən (next), tuoka (finally), hanggo (but).
+-->
+
+1. Add information, as an extra person, thing, or circumstance: unia (in addition, also, secondly, what's more, furthermore, moreover), used at beginning of sentences or clauses; hida (also, too, as well), used at the end of sentences; unito (and then), something happens after; soita (again) another time, once more; eili (another); (first，second，third，fourth, ....)
+2. To show the order in time: now，then，before，after，afterwards，earlier，later，immediately，soon，next，in a few days，gradually，suddenly，finally. Notice those words are grammarly known as "adverbs" since they are used to decorate verbs.
+
+（3）表示空间顺序的过渡词：near（to），far（from），in front of，behind，beside，beyond，above，below，to the right/left，around，outside等。
+（4）表示比较的过渡词：in the same way，just like，just as等。
+（5）表示转折的过渡词：but，still，yet，however，never the less，none the less，on the contrary，in spite of/ in spite of the fact that，even though，although，despite / despite the fact that等。
+（6）一方面，另一方面：on the one hand，on the other hand，for one thing，for another等。
+（7）表示结果和原因的过渡词：because，since，so，as a result，therefore，then，furthermore，otherwise等。（as a result ,therefore, thus并不是连词而是副词，所以经常是放句首，用逗号与后面句子隔开）
+（8）表示目的的过渡词：for this reason，for this purpose，so that，in order to等。
+（9）表示强调的过渡词：in fact，indeed，surely，necessarily，certainly，without any doubt，truly，to repeat，above all，most important等。
+（10）表示解释说明的过渡词：for example，in fact，in this case，for actually， for instance等。
+（11）表示总结的过渡词：in a word，above all,，all in all，finally，at last，in conclusion，as I have shown，in another word，in brief，in short，in general，on the whole，as has been stated，last but not least,in addition等。
 
 ## Punctuation
 
