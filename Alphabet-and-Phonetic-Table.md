@@ -2,7 +2,7 @@
 
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
-| ai | | | As in "/ey/e" |
+| ai | | | As in "/ey/e"; Not the same as "a-i" |
 | an | η | | |
 | e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
