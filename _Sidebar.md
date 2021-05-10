@@ -52,6 +52,7 @@
   <summary>Collection</summary>
 
   * [[Basic Grammar]]
+  * [[Common Sentence Structures]]
   * [[Word Types]]
   * [[Language Construct]]
   * [[Number]]
