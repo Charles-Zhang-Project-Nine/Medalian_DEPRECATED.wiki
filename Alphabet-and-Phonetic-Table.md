@@ -3,10 +3,13 @@
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | an | η | | |
-| ε | ε/ə | | |
-| m | m | /m/ | |
+| e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
+| ε | ε/ə | | |
+| i | i | | As in "s/ea/" |
+| m | m | /m/ | |
 | ou | Ö | | As in "/Oh/" |
+| u | u | | As in "c/oo/l" |
 
 # Consonants
 
