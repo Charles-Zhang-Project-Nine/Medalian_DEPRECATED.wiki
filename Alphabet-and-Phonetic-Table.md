@@ -8,7 +8,8 @@
 | ε | ε/ə | | |
 | i | i | | As in "s/ea/" |
 | m | m | /m/ | |
-| ou | Ö | | As in "/Oh/" |
+| o | o | | As in "/o/pen" |
+| ou | Ö | | As in "/oh/" |
 | u | u | | As in "c/oo/l" |
 
 # Consonants
