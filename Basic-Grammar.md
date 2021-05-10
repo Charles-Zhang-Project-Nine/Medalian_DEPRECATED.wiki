@@ -24,7 +24,7 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 Conjunction is a part of speech that can be used to connect **words**, **phrases**, or **clauses** to express a variety of relationships and meanings. In addition, "**discourse marker**" are used to call conjunctions that join sentences together. In Medalian conjunctions can be either a single word or a phrase or certain [[sentence structures|Common Sentence Structures]]. Some adverbs serve similar functions as conjunctions so they are included here as well.
 
-There are tens of thousands of words in Medalian but there are only a few commonly used conjunctions. The other forms of more exotic forms of conjunctions are seen in various literature work and historical documents written in Medalian.
+There are tens of thousands of words in Medalian but there are only a few commonly used conjunctions. The other forms of more exotic forms of conjunctions are seen in various literature work and historical documents written in Medalian across the millenniums.
 
 <!--
 Several commonly used conjunctions: cui (because), shikata (so), umima (furthermore, moreover, similarly), umie (again, and, also), kanta (besides), zogən (next), tuoka (finally), hanggo (but).
