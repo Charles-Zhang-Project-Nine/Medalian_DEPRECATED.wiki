@@ -12,6 +12,7 @@
 | o | o | | As in "/o/pen" |
 | ou | ö | /ø/? or /œ/? | As in "/oh/" |
 | u | u | | As in "c/oo/l" |
+| yu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or just letter "U" |
 
 # Consonants
 
