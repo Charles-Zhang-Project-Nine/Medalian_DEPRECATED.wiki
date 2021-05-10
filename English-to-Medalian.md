@@ -20,6 +20,8 @@ collection. [Noun] sema
 
 family. [Noun] semola
 
+fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
+
 ## G
 
 government. [Noun] frika, freka
