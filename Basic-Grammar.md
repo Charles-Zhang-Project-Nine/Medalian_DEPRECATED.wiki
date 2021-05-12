@@ -6,6 +6,8 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 # Sentence Structure
 
+In general, verbs are put at the end of the sentence, and all particles and components of the action are mentioned before the action - however, the grammar is mostly flexible as long as it's not ambiguous.
+
 # Syntaxes
 
 **Adjectives** can be put after nouns and usually is, to serve as modifiers. "sa" (it) is used everywhere instead of "this" (sai) "that" (sama/sane) etc but followed by more specific adjectives to further constraint the context <sup>[discussion](https://github.com/Charles-Zhang-Project-Nine/Medalian/discussions/5)</sup>.
