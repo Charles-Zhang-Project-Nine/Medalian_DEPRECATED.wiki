@@ -1,5 +1,6 @@
-## Expressing States
+## Expressing State of Being
 
+(In terms of grammar...) vi
 
 
 ## Conditionals
