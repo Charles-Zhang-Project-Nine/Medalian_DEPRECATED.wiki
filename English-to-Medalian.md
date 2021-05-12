@@ -76,9 +76,13 @@ squared, squared-shaped, square-like. [Adjective] ikunai
 
 ## T
 
-time. [Noun] uma
+time. [Noun] dokina
 
 together. [Adjective] semoi
+
+## W
+
+what. [Noun] uma
 
 ## Y
 
