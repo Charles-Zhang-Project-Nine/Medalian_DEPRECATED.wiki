@@ -48,7 +48,9 @@ it. [Noun, Pronoun] ima
 
 ## L
 
-L. [Verb] dailu
+like. [Verb] dailu (want, desire)
+
+love. [Verb] pəlietu (strong passion)
 
 ## N
 
