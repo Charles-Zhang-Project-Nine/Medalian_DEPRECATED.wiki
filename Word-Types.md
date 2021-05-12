@@ -31,5 +31,7 @@ Some useful tips from and an English speaker's point of view:
 
 Example: *Onzi wa Yaci nawa sen hyu zanshu*./*Onzi sen hyu zanshu imeni Yaci*./*Yaci (tau) sen zanshu Onzi*. (Need to work on it, sounds too much like Japanese, lack an exotic elegance of a western style language)
 
+To express that something happens in the past, one can either: 1) Add explicit timing (more formal); 2) Add particle "kesu" after the verb (more casual); 3) Use conjugation "-(a)kiu".
+
 ## Pronouns
 
