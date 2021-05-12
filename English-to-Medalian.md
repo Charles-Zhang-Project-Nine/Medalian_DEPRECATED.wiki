@@ -4,6 +4,8 @@ age. [Noun] muda
 
 ## B
 
+badge. [Noun] nakona
+
 before. [Preposition] ani- (Adj.)
 
 book. [Noun] hrusama
