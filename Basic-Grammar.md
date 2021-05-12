@@ -20,7 +20,7 @@ To express "something shaped", e.g. "square shaped", one can use either a word f
 
 # Verb Conjugations
 
-Verbs ending in "e"-type (including e,ζ,ə) vowels can change "e" into "a" to denote a noun - the exact connotation for the noun is conventional.
+Verbs ending in "-u" can add "-a" to turn it into a noun. Verbs ending in "e"-type (including e,ζ,ə) vowels can change "e" into "a" to denote a noun - the exact connotation for the noun is conventional.
 
 # Adjective Inflections
 
