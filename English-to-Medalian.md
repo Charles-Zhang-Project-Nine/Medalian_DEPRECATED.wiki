@@ -48,9 +48,21 @@ it. [Noun, Pronoun] ima
 
 ## L
 
+language. [Noun] paliasa, paliasalu
+
 like. [Verb] dailu (want, desire)
 
-love. [Verb] pəlietu (strong passion)
+love. [Verb] pulietu (strong passion)
+
+## Miss
+
+miss. [Verb] sꝍniekə 
+
+Medalian language. [Noun] Mədaliasa
+
+Medalian script. [Noun] Yaxilika
+
+Medalian circular script. [Noun] Samufa
 
 ## N
 
@@ -58,7 +70,7 @@ name. [Noun] ia, kənia, nomnia, semolaia, otria
 
 new. [Adjective] lai
 
-number. [Noun] nanoa
+number. [Noun] nanoa (na2no5a1)
 
 ## O
 
@@ -82,7 +94,7 @@ squared, squared-shaped, square-like. [Adjective] ikunai
 
 time. [Noun] dokina
 
-this. [Pronounc] hina
+this. [Pronounc] hina (hi5na)
 
 together. [Adjective] semoi
 
