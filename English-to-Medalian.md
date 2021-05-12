@@ -44,6 +44,8 @@ house. [Noun] weka
 
 I. [Noun, Pronoun] da (casual), maito (differentiation, formal), sasaz (informal)
 
+it. [Noun, Pronoun] ima
+
 ## L
 
 L. [Verb] dailu
