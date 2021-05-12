@@ -32,11 +32,13 @@ grouped. [Adjective] semi
 
 ## H
 
+he. [Noun, Pronoun] ida, amida (differentiation, don't use with "-i")
+
 house. [Noun] weka
 
 ## I 
 
-I. [Noun, Pronoun] da
+I. [Noun, Pronoun] da (casual), maito (differentiation, formal), sasaz (informal)
 
 ## L
 
@@ -52,10 +54,20 @@ new. [Adjective] lai
 
 open. [Verb] muka (open doors, containers, etc.), nime (open books)
 
+of. [Preposition] ti
+
 ## P
 
 people. [Noun] medala (Medalian people)
 
+## S
+
+she. [Noun, Pronoun] ila, amila (differentiation, don't use with "-i")
+
 ## T
 
 together. [Adjective] semoi
+
+## Y
+
+you. [Noun, Pronoun] ita, amu (differentiation), nayo (casual), dontaino (dontayino) (formal, respectful, "your honored")
