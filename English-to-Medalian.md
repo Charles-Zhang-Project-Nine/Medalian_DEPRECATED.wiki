@@ -66,6 +66,10 @@ people. [Noun] medala (Medalian people)
 
 she. [Noun, Pronoun] ila, amila (differentiation, don't use with "-i")
 
+square. [Noun] ikuna
+
+squared, squared-shaped, square-like. [Adjective] ikunai
+
 ## T
 
 together. [Adjective] semoi
