@@ -26,7 +26,7 @@ collection. [Noun] sema
 
 ## E
 
-effort. [Noun] ifaino/ifanio
+effort. [Noun] ifainio
 
 ## F
 
