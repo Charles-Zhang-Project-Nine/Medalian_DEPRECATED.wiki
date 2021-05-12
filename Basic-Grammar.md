@@ -14,8 +14,7 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 Most of the time a noun added with "-i" can be used to express 's, of, 的 semantics. This is equivalent to the more formal (written) version of "ti". For instance: *Dai nakona.* = *Nakona ti maito.* = *My badge*.
 
-To express "something shaped", e.g. "square shaped", one can use either a word for it, or use a declension by add "-kanoi" to express "something-like":  
-*ikunakanoi* = *ikunai* = *Square-like* = *Square-shaped*. (or maybe simply "-ni"?)
+To express "something shaped", e.g. "square shaped", one can use either a word for it, or use a declension by add "-ni" or "-kanoi"to express "something-like": *ikunakanoi* = *ikunai* = *Square-like* = *Square-shaped*. Notice "-ni" is more common and can denote abstract concepts, e.g. umani, while "-kanoi" is more specific about shapes of things.
 
 # Verb Conjugations
 
