@@ -24,6 +24,10 @@ cold. [Adjective] freti
 
 collection. [Noun] sema
 
+## E
+
+effort. [Noun] ifaino
+
 ## F
 
 family. [Noun] semola
