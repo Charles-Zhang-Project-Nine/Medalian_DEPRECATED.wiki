@@ -7,7 +7,7 @@ Kainians - Amuma, Axi, Abahutan (Empire), Anti, Anzu, Anfuru, Auu, Biro (Birau),
 
 Dando - Konralika
 
-Konralika - Medala
+Konralika - Medala (Notice this line might also be "Abahutan" instead, see [[Scripts|Scripts#background]])
 
 Medala - Kruk, Ikuria
 
