@@ -106,4 +106,4 @@ what. [Noun] uma
 
 ## Y
 
-you. [Noun, Pronoun] ita, amu (differentiation), nayo (casual), dontaino (dontayino) (formal, respectful, "your honored")
+you. [Noun, Pronoun] ita, amu (differentiation), nayo (casual), dontaino (dontayino) (formal, respectful, "your honored"), donta (semi-formal, intimate)
