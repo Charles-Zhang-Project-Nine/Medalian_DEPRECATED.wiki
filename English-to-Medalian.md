@@ -10,7 +10,11 @@ before. [Preposition] ani- (Adj.)
 
 book. [Noun] hrusama
 
+bring. [Verb] tolibu
+
 building. [Noun] meiya, weka
+
+buy. [Verb] saru
 
 ## C
 
@@ -27,6 +31,8 @@ family. [Noun] semola
 fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
 
 ## G
+
+gift. [Noun] putica
 
 government. [Noun] frika, freka
 
