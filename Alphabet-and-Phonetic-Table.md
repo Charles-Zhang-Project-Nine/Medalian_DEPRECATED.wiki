@@ -8,7 +8,6 @@
 | ei | ζ | /eɪ/ | As in "h/ay/" |
 | ε | ε/ə | | |
 | i | i | | As in "s/ea/" |
-| m | m | /m/ | |
 | o | o | | As in "/o/pen" |
 | ou | ö | /ø/? or /œ/? | As in "/oh/" |
 | u | u | | As in "c/oo/l" |
@@ -20,6 +19,7 @@
 | --- | --- | --- | --- |
 | c | | | As in "菜" |
 | dg | | | As in "fri/dg/e" |
+| m | m | /m/ | |
 | s | | | As in "/s/pan" |
 | sh | | | As in "/sh/rine" |
 | th | | | As in "/z/eus" |
