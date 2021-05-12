@@ -80,6 +80,8 @@ squared, squared-shaped, square-like. [Adjective] ikunai
 
 time. [Noun] dokina
 
+this. [Pronounc] hina
+
 together. [Adjective] semoi
 
 ## W
