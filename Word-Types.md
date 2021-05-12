@@ -30,3 +30,6 @@ Some useful tips from and an English speaker's point of view:
 2. **Present progressive tense** is represented through the use of "**sen**";
 
 Example: *Onzi wa Yaci nawa sen hyu zanshu*./*Onzi sen hyu zanshu imeni Yaci*./*Yaci (tau) sen zanshu Onzi*. (Need to work on it, sounds too much like Japanese, lack an exotic elegance of a western style language)
+
+## Pronouns
+
