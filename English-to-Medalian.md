@@ -14,6 +14,8 @@ building. [Noun] meiya, weka
 
 ## C
 
+clock. [Noun] uma
+
 cold. [Adjective] freti
 
 collection. [Noun] sema
@@ -52,6 +54,8 @@ name. [Noun] ia, kənia, nomnia, semolaia, otria
 
 new. [Adjective] lai
 
+number. [Noun] nanoa
+
 ## O
 
 open. [Verb] muka (open doors, containers, etc.), nime (open books)
@@ -71,6 +75,8 @@ square. [Noun] ikuna
 squared, squared-shaped, square-like. [Adjective] ikunai
 
 ## T
+
+time. [Noun] uma
 
 together. [Adjective] semoi
 
