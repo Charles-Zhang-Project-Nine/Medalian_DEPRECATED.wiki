@@ -94,7 +94,9 @@ squared, squared-shaped, square-like. [Adjective] ikunai
 
 time. [Noun] dokina
 
-this. [Pronounc] hina (hi5na)
+this. [Pronoun] hina (hi5na)
+
+this. [Determiner] hinaini
 
 together. [Adjective] semoi
 
