@@ -9,9 +9,10 @@
 | ε | ε/ə | | |
 | i | i | | As in "s/ea/" |
 | o | o | | As in "/o/pen" |
-| ou | ö | /ø/? or /œ/? | As in "/oh/" |
+| ou | ö | /ø/? or /œ/? | As in "/oh/" or letter "O" |
+| on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/" |
 | u | u | | As in "c/oo/l" |
-| yu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or just letter "U" |
+| yu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
 
 # Consonants
 
