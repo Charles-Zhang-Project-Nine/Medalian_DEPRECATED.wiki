@@ -3,11 +3,13 @@
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | ai | ä | | As in "/ey/e"; Not the same as "a-i" |
-| an | η | | |
+| an | η | | As in "/an/"|
+| ang | ɑ | | As in "nu/an/ce"| 
 | e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
 | ε | ε/ə | | |
 | i | i | | As in "s/ea/" |
+| in | ɪ/i̯ | | As in "/in/" |
 | o | o | | As in "/o/pen" |
 | ou | ö | /ø/? or /œ/? | As in "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/" |
