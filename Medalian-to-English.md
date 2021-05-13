@@ -1,6 +1,6 @@
 chanmui: Eternal, everlasting
 
-Doita: Medalian Queen, 多依塔
+Doita: Medalian Queen, 多依塔/天来女王/珺
 
 hinaini nanoa ti (phrase): This much of
 
