@@ -6,6 +6,10 @@ age. [Noun] muda
 
 badge. [Noun] nakona
 
+beauty. [Noun] sev-, sevnia
+
+beautiful. [Noun] sevi
+
 before. [Preposition] ani- (Adj.)
 
 book. [Noun] hrusama
