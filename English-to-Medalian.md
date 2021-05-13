@@ -120,6 +120,8 @@ this. [Determiner] hinaini
 
 together. [Adjective] semoi
 
+tomb. [Noun] kapla
+
 ## W
 
 what. [Noun] uma
