@@ -106,6 +106,8 @@ squared, squared-shaped, square-like. [Adjective] ikunai
 
 ## T
 
+temple. [Noun] darm (temple in general), doitan (specialized form built for Medalian Queens)
+
 time. [Noun] dokina
 
 this. [Pronoun] hina (hi5na)
