@@ -120,7 +120,7 @@ this. [Determiner] hinaini
 
 together. [Adjective] semoi
 
-tomb. [Noun] kapla
+tomb. [Noun] kapla (also means resting place, used both for the live and dead)
 
 ## W
 
