@@ -29,7 +29,7 @@ Here are some well-known inherited "*key names*" (family names, root names, roya
 | Kaiyo | | | |
 | Melo | | | |
 | Mudi | | | |
-| Ora | As in "ori", elegance | The first generation of modern Medala Queen. | Keyname for later Queen inheritage; o1ra5. |
+| Ora | As in "ori", elegance | The first generation of modern Medala Queen. | Keyname for later Queen inheritage; o2ra5. |
 | Osawa | | | |
 | Rui | | | |
 | Uhan | | | |
