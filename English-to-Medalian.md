@@ -118,6 +118,8 @@ this. [Pronoun] hina (hi5na)
 
 this. [Determiner] hinaini
 
+throne. [Noun] negia (refers specifically to the seat, not the position itself)
+
 together. [Adjective] semoi
 
 tomb. [Noun] kapla (also means resting place, used both for the live and dead)
