@@ -1,13 +1,17 @@
-## Background
+## Overview
 
 For a long time (65KYA to 45KYA) the Medalian language didn't have a systematic writing script - in fact, at that time there is not a single "**Medalian**" language. Different factions, tribes, and nations speak their different local dialects, and despite the very early effort of unification, cultural changes exist and a single "Medalian" identity wasn't formed until the determining battle at *Hanfgul* where the *Nanli* tribe finally lost to the Nation of *Gonggi*, and **the total war** ended with all 36 western nations surrender to the east, and the new world recognized **Abahutan** as its leader. Ever since, the Abahutania have been trying to standardize trading, measuring, transportation of goods, and global communication. In the year of 42375 AME, the great Abahutania king invented a system of writing known as "???", initially used for documenting financial records for the imperial court. Later in year 42300 AME, the Konralika Court - Imperial Court of Nations - formed, and the headmaster of the court **Falin Bansai Amuken** announced the **Edict of the World** (天下诏书), populating a new consistent form of writing for all populations across Kai under the Konralika regime.
 
-Some 20K years later, when the first Queen of Medala **Ora Busa Lika** started in the town of **Pouma**, she initiated and her followers used a new modified form of writing that simplified earlier Konralika Court scripts. That's the foundation of modern Medalian Scripts we have now. The new script system is called **Yaxilika**.
+Some 20K years later, when the first Queen of Medala **Ora Busa Lika** started in the town of **Pouma**, she initiated and her followers used a new modified form of writing that simplified earlier Konralika Court scripts. That's the foundation of modern Medalian Scripts we have now. The new script system is called **Xilika**.
 
 There are a few variations of Medalian scripts, or different fonts, that can be used on different medium and by using somewhat different writing formats - notable example being the circular writing style used for decorative elements, and a more unrestrained writing style that looks like wild scribbles.
 
-## Overview
+## Xilika (西里卡文)
 
 Every written sentence in Medalian represents a (slightly curved) **forward path**. Meaning along the path is notated by using **changes**.
 
-The (current implementation of) Medalian script contains two parts: the "changes" representing vowels, and the "marks" representing consonants. Some forms of punctuations are deployed as well, notably spaces, crosses and straight bars - though those are not strictly necessary.
+The (current implementation of) Medalian script contains two parts: the "changes" representing vowels, and the "marks" representing consonants. Some forms of punctuations are deployed as well, notably spaces, crosses, and straight bars - though those are not strictly necessary.
+
+## Uensuri (苏里文)
+
+There is, however, a shorthand for otherwise mouthful writing in Xilika called Uensuri - multiple different syllables can map to different glyphs for quicker short-hand writing of many words. This is widely used in a variety of both formal and casual circumstances.
