@@ -78,7 +78,7 @@ miss. [Verb] sꝍniekə
 
 Medalian language. [Noun] Mədaliasa
 
-Medalian script. [Noun] Yaxilika
+Medalian script. [Noun] Xilika, Uensuri
 
 Medalian circular script. [Noun] Samufa
 
