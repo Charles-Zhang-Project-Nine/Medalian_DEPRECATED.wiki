@@ -41,17 +41,17 @@
 
 The Medalian culture defines their alphabet in this fashion, which is also sometimes used to denote **order of a sequence of objects**:
 
-a - alama
-u - ulei
-i - ish
-o - orio
-e - eiphin
-ai - ailmu
-ei - eishon
-ang - angzi
-in - innu
-ou - oumou
-on - ontai
-yu - yukir
-ə - ədu
-ζ - ζta
+a - alama  
+u - ulei  
+i - ish  
+o - orio  
+e - eiphin  
+ai - ailmu  
+ei - eishon  
+ang - angzi  
+in - innu  
+ou - oumou  
+on - ontai  
+yu - yukir  
+ə - ədu  
+ζ - ζta  
