@@ -2,6 +2,7 @@
 
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
+| a | a | | As in "/ah/" |
 | ai | ä | | As in "/ey/e"; Not the same as "a-i" |
 | an | η | | As in "/an/"|
 | ang | ɑ | | As in "nu/an/ce"| 
@@ -35,3 +36,22 @@
 * z: /ts/
 * th: /z/
 * s: /s/
+
+# Alphabetic Order
+
+The Medalian culture defines their alphabet in this fashion, which is also sometimes used to denote **order of a sequence of objects**:
+
+a - alama
+u - ulei
+i - ish
+o - orio
+e - eiphin
+ai - ailmu
+ei - eishon
+ang - angzi
+in - innu
+ou - oumou
+on - ontai
+yu - yukir
+ə - ədu
+ζ - ζta
