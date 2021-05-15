@@ -68,6 +68,8 @@ When a number is used to express orders, or constituting numbers in a sequence, 
 
 For example: *Unani, muka furidgi; .. .. aipou*. First, open the fridge, then take the apple out.
 
+Sometimes a single "-i" is used when followed directly by the object to mean "the first", "the second", ... etc.: **Unai Fukshi** - The first moon.
+
 ### Numbering
 
 When numbering a sequence of objects, it's sometimes customary to use the [[alphabet order|Alphabet-and-Phonetic-Table#alphabetic-order]].
