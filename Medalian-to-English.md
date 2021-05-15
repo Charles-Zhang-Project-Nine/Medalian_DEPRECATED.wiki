@@ -8,6 +8,8 @@ kor: For, towards, give. E.g. Da kor ita sarakiu (from saru) uni putica. I bough
 
 lafuria: spouse, love-for-life
 
+Minbi Eyok: A local form of close combat on Kai, developed by master Min (Ming).
+
 nu: Punctuation.
 
 Samufa/Sasamu: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
