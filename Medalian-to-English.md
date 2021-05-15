@@ -1,5 +1,7 @@
 a-i: Body
 
+ah (a): (Exclamation) Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
+
 cmui: Slow
 
 chanmui: Eternal, everlasting
