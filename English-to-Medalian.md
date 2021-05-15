@@ -28,6 +28,10 @@ cold. [Adjective] freti
 
 collection. [Noun] sema
 
+## D
+
+distant. [Adjective] osmai
+
 ## E
 
 effort. [Noun] ifainio
