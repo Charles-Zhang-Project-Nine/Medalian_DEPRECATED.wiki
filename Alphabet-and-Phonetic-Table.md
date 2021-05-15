@@ -15,6 +15,7 @@
 | ou | ö | /ø/? or /œ/? | As in "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/" |
 | u | u | | As in "c/oo/l" |
+| ui | ui | | As in "/we/" |
 | yu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
 
 # Consonants
