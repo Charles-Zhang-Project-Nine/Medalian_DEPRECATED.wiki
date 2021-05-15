@@ -36,6 +36,10 @@ effort. [Noun] ifainio
 
 family. [Noun] semola
 
+fight. [Noun] eika
+
+fight. [Verb] eyaku
+
 fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
 
 ## G
