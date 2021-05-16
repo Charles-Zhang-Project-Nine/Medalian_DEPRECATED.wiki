@@ -24,4 +24,6 @@ nu: Punctuation.
 
 Samufa/Sasamu: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
+sika (ska, syika):
+
 xisaci: broad, large, expansive
