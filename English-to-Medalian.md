@@ -58,7 +58,7 @@ grouped. [Adjective] semi
 
 ## H
 
-he. [Noun, Pronoun] ida, amida (differentiation, don't use with "-i")
+he. [Noun, Pronoun] on, ida, amida (differentiation, don't use with "-i")
 
 house. [Noun] weka
 
@@ -70,7 +70,7 @@ intellect. [Noun] uaik-, uaika
 
 intellectural. [Noun] uaikni (smart)
 
-it. [Noun, Pronoun] ima
+it. [Noun, Pronoun] hana, ima
 
 ## L
 
@@ -110,7 +110,7 @@ people. [Noun] medala (Medalian people)
 
 ## S
 
-she. [Noun, Pronoun] ila, amila (differentiation, don't use with "-i")
+she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
 
 square. [Noun] ikuna
 
