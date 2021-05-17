@@ -70,7 +70,7 @@ intellect. [Noun] uaik-, uaika
 
 intellectural. [Noun] uaikni (smart)
 
-it. [Noun, Pronoun] hana, ima
+it. [Noun, Pronoun] hena, ima
 
 ## L
 
