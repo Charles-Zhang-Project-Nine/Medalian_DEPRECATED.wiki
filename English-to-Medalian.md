@@ -124,7 +124,7 @@ time. [Noun] dokina
 
 this. [Pronoun] hina (hi5na)
 
-this. [Determiner] hinaini
+this. [Determiner] hinaini (it's ä, not hina-ini)
 
 throne. [Noun] negia (refers specifically to the seat, not the position itself)
 
