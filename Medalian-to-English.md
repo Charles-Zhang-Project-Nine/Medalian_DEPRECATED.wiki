@@ -12,7 +12,7 @@ hinaini nanoa ti (phrase): This much of
 
 kor: For, towards, give. E.g. Da kor ita sarakiu (from saru) uni putica. I bought a gift for you.
 
-lafuria: spouse, love-for-life
+lafuria/lafurai: (Noun) spouse, love-for-life.
 
 Minbi Eyok: A local form of close combat on Kai, developed by master Min (Ming).
 
@@ -20,9 +20,13 @@ muma: Eye.
 
 mui: Quiet, mute, dumb.
 
-nu: Punctuation.
+mulei: (Noun)
 
-Samufa/Sasamu: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
+nufei: (Noun)
+
+numa: (Noun) Punctuation.
+
+Samufa/Sasamu: (Noun) A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
 sika (ska, syika):
 
