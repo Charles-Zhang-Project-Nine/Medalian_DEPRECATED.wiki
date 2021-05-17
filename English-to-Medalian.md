@@ -128,6 +128,8 @@ this. [Determiner] hinaini (it's ä, not hina-ini)
 
 throne. [Noun] negia (refers specifically to the seat, not the position itself)
 
+to. [] e (yes, a single sound; E.g. a letter to someone)
+
 together. [Adjective] semoi
 
 tomb. [Noun] kapla (also means resting place, used both for the live and dead)
