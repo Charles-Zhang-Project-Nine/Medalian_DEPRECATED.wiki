@@ -22,13 +22,24 @@
 
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
+| b | b | | As in "/b/ank" |
 | c | | | As in "菜" |
+| d | d | | As in "/d/are" |
 | dg | | | As in "fri/dg/e" |
-| m | m | /m/ | |
+| g | g | | As in "/g/as" |
+| h | h | | As in "/h/elp" |
+| k | k | | As in "/c/an" |
+| m | m | /m/ | As in "/m/other" |
+| n | n | | As in "/N/ame" |
+| p | p | | As in "/p/an" |
+| r | r | | As in "/r/eason" |
 | s | | | As in "/s/pan" |
 | sh | | | As in "/sh/rine" |
+| t | t | | As in "/t/ower" |
 | th | | | As in "/z/eus" |
+| w | w | | As in "/w/hat", it's like the shorter version of vowel "u" |
 | xi | x | | As in "吸" |
+| y | | | As in "/y/es", it's like the shorter version of vowel "i" |
 | z | | | As in "赞" |
 
 # Special Distinctions
