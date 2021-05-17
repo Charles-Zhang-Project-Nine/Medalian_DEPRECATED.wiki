@@ -42,6 +42,10 @@
 | y | | | As in "/y/es", it's like the shorter version of vowel "i" |
 | z | | | As in "赞" |
 
+# Biliteral 
+
+Biliterals are most relevant in written forms.
+
 # Special Distinctions
 
 * c: /tsʰ/ 
