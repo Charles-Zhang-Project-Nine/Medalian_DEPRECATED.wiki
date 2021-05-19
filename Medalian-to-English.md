@@ -1,18 +1,40 @@
+## A
+
 a-i: Body
 
 ah (a): (Exclamation) Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
+
+## C
 
 cmui: Slow
 
 chanmui: Eternal, everlasting
 
+## D
+
 Doita: Medalian Queen, 多依塔/天来女王/珺
 
-hinaini nanoa ti (phrase): This much of
+## Ə
+
+əhou ə1hou5
+
+## F
+
+fepulangs (fepulans; 弗普郎斯) fe3pu1lang5s1 fe5pu1langs1: (Noun) Name of the legendary creator of the universe.
+
+## H
+
+hinaini nanoa ti [phrase]: This much of
+
+## K
 
 kor: For, towards, give. E.g. Da kor ita sarakiu (from saru) uni putica. I bought a gift for you.
 
+## L
+
 lafuria/lafurai: (Noun) spouse, love-for-life.
+
+## M
 
 Minbi Eyok: A local form of close combat on Kai, developed by master Min (Ming).
 
@@ -22,12 +44,18 @@ mui: Quiet, mute, dumb.
 
 mulei: (Noun)
 
+## N
+
 nufei: (Noun)
 
 numa: (Noun) Punctuation.
 
+## S
+
 Samufa/Sasamu: (Noun) A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
 sika (ska, syika):
+
+## X
 
 xisaci: broad, large, expansive
