@@ -1,3 +1,7 @@
+# Note on Pronunciation
+
+Any change in accent (声调) can be classified as either: 1) Variation in pronunciation (while making the sound); 2) Difference in duration; 3) Difference in "tone" (as in music).
+
 # Vowels
 
 | Romanization | Syllable | Pronunciation | Note |
