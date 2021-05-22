@@ -138,6 +138,8 @@ tomb. [Noun] kapla (also means resting place, used both for the live and dead)
 
 what. [Noun] uma
 
+wind. [Noun] fula
+
 ## Y
 
 you. [Noun, Pronoun] ita, amu (differentiation), nayo (casual), dontaino (dontayino) (formal, respectful, "your honored"), donta (semi-formal, intimate)
