@@ -13,4 +13,4 @@ Medala - Kruk, Ikuria
 
 Ikuria - Xiramu
 
-Kruk - Kərowrau, Yukryle, Ukri, Ləsaifeni
+Kruk - Kərowrau, Yukryle, Ukri, Ləsaifeni, (Krok/Krog)
