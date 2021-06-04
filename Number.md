@@ -29,7 +29,6 @@ Medalian people use a hexadecimal numbering system just like ours. Here are the 
 | 100 | seina |
 | 1000 | mantona |
 | 5000 | dgiena |
-| 10^3 | dgiena |
 | 10^4 | butsuna |
 | 10^5 | shana |
 | 10^6 | buna |
