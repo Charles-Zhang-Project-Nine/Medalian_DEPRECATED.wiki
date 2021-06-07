@@ -30,6 +30,8 @@ collection. [Noun] sema
 
 ## D
 
+die. [Verb] ("Stop-Existing"; In Medalian culture, there is no after-life; People cherish the living)
+
 distant. [Adjective] osmai
 
 ## E
