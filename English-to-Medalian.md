@@ -66,7 +66,7 @@ house. [Noun] weka
 
 ## I 
 
-I. [Noun, Pronoun] da (casual), maito (differentiation, formal), sasaz (informal)
+I. [Noun, Pronoun] da (casual), maito (differentiation, formal), sasaz (informal), mu
 
 intellect. [Noun] uaik-, uaika
 
