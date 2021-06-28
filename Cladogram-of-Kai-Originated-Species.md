@@ -9,7 +9,7 @@ Dando - Konralika
 
 Konralika - Medala (Notice this line might also be "Abahutan" instead, see [[Scripts|Scripts#background]])
 
-Medala - Kruk, Ikuria
+Medala - Kruk, Ikuria, Miah
 
 Ikuria - Xiramu
 
