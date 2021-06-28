@@ -36,6 +36,8 @@ lafuria/lafurai: (Noun) spouse, love-for-life.
 
 ## M
 
+Miah (Mia, Mi5a1, 米亚): (Noun) Space-age expeditionary branch of Medalian development, seeking to unite and reach The Seed and broadcast knowledge of the common ancestry.
+
 Minbi Eyok: A local form of close combat on Kai, developed by master Min (Ming).
 
 muma: Eye.
