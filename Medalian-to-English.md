@@ -1,6 +1,6 @@
 ## A
 
-a-i: Body
+a-i (a2i5): Body
 
 ah (a): (Exclamation) Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
 
