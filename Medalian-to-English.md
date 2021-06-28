@@ -58,6 +58,8 @@ Samufa/Sasamu: (Noun) A circular-shaped written Medalian script; Used in religio
 
 sika (ska, syika):
 
+sarika (sa2ri4ka3): (Noun) Undertake, project, mission, development plan. E.g. Mu ti sarika (My project).
+
 ## X
 
 xisaci: broad, large, expansive
