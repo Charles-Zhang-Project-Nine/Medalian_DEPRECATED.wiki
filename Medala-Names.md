@@ -23,7 +23,8 @@ Here are some well-known inherited "*key names*" (family names, root names, roya
 | Dəxin | | | |
 | Ein | | | |
 | Eks (ekəsi) | | | |
-| Falin | | | Konralika "Imperial Court of Nations"　|
+| Falin | | | Konralika "Imperial Court of Nations" |
+| Gu-ang | | | |
 | Gruk | Nobility | | The name later becomes an inspiration for Kruk. |
 | Kai | | | |
 | Kaiyo | | | |
