@@ -30,7 +30,7 @@ Here are some well-known inherited "*key names*" (family names, root names, roya
 | Melo | | | |
 | Mudi | | | |
 | Ora | As in "ori", elegance | The first generation of modern Medala Queen. | Keyname for later Queen inheritage; o2ra5. |
-| Osawa | | Appointed military general and army of defense for the royal throne, i.e. the Ora name. | Close family relationship with Ora. |
+| Osawa | | Appointed military general and army of defense for the royal throne, i.e. the Ora name. | Close family relationship with Ora. Consider changing into Osuma to avoid collision with JPN surname. |
 | Rui | | | |
 | Uhan | | | |
 | Wrentha (Urentha) | | | |
