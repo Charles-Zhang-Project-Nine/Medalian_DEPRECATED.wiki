@@ -35,3 +35,9 @@ To express that something happens in the past, one can either: 1) Add explicit t
 
 ## Pronouns
 
+## Adverbs
+
+**Locational**
+
+Here: Ista  
+There: Burata
