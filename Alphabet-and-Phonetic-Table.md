@@ -27,9 +27,9 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | b | b | | As in "/b/ank" |
-| c | | | As in "菜" |
+| c | ç | | As in "菜" |
 | d | d | | As in "/d/are" |
-| dg | | | As in "fri/dg/e" |
+| dg | ʒ | | As in "fri/dg/e" |
 | g | g | | As in "/g/as" |
 | h | h | | As in "/h/elp" |
 | k | k | | As in "/c/an" |
@@ -37,15 +37,15 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | n | n | | As in "/N/ame" |
 | p | p | | As in "/p/an" |
 | r | r | | As in "/r/eason" |
-| s | | | As in "/s/pan" |
-| sh | | | As in "/sh/rine" |
+| s | s | | As in "/s/pan" |
+| sh | ʂ | | As in "/sh/rine" |
 | t | t | | As in "/t/ower" |
-| th | | | As in "/z/eus" |
-| ð | | | As in "/th/us" |
+| th/zv | ʑ | | As in "/z/eus" |
+| zt | ð | | As in "/th/us" |
 | w | w | | As in "/w/hat", it's like the shorter version of vowel "u" |
 | xi | x | | As in "吸" |
-| y | | | As in "/y/es", it's like the shorter version of vowel "i" |
-| z | | | As in "赞" |
+| y | ʝ | | As in "/y/es", it's like the shorter version of vowel "i" |
+| z | ʐ | | As in "赞" |
 
 # Biliteral 
 
