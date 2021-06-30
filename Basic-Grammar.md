@@ -6,7 +6,9 @@ Whenever any subject or object is known to both speakers and very clear from the
 
 # Sentence Structure
 
-In general, verbs are put at the end of the sentence, and all particles and components of the action are mentioned before the action - however, the grammar is mostly flexible as long as it's not ambiguous.
+~~In general, verbs are put at the end of the sentence, and all particles and components of the action are mentioned before the action - however, the grammar is mostly flexible as long as it's not ambiguous.~~
+
+Here is a complete sentence structure: Adv. Verb. (Predicate) Sub. P. Obj.
 
 # Syntaxes
 
