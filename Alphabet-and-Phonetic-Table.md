@@ -41,6 +41,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | sh | | | As in "/sh/rine" |
 | t | t | | As in "/t/ower" |
 | th | | | As in "/z/eus" |
+| ð | | | As in "/th/us" |
 | w | w | | As in "/w/hat", it's like the shorter version of vowel "u" |
 | xi | x | | As in "吸" |
 | y | | | As in "/y/es", it's like the shorter version of vowel "i" |
@@ -52,10 +53,10 @@ Biliterals are most relevant in written forms.
 
 # Special Distinctions
 
-* c: /tsʰ/ 
-* z: /ts/
-* th: /z/
-* s: /s/
+* c: /tsʰ/, as in "参".
+* z: /ts/, as in "赞".
+* th: /z/, as in "/z/eus/"
+* s: /s/, as in "/s/pecial/"
 
 # Alphabetic Order
 
