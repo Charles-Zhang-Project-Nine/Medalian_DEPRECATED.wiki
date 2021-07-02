@@ -20,4 +20,8 @@ There is, however, a shorthand for otherwise mouthful writing in Xilika called U
 
 ## Bilaterals
 
-To solve the problem of writing multiple consonants together, Medalian script uses a special "consonant + vowel" combination as bilateral in such scenarios.
+To solve the problem of writing multiple consonants together, Medalian script uses a special "consonant + vowel" combination as bilateral in such scenarios. (Notice this might not be necessary if we instead of use hadash to denote constants, we use hadash to denote vowels instead).
+
+# Elements
+
+* Instead of denoting consonants with hadash, which are too many, we should instead indicate vowels with hadash.
