@@ -100,6 +100,8 @@ new. [Adjective] lai
 
 number. [Noun] nanoa (na2no5a1)
 
+no. [Determiner] bukon
+
 ## O
 
 open. [Verb] muka (open doors, containers, etc.), nime (open books)
@@ -109,6 +111,8 @@ of. [Preposition] ti
 ## P
 
 people. [Noun] medala (Medalian people)
+
+person. [Noun] hasa (individual)
 
 ## S
 
@@ -141,6 +145,8 @@ tomb. [Noun] kapla (also means resting place, used both for the live and dead)
 what. [Noun] uma
 
 wind. [Noun] fula
+
+world. [Noun] ailad
 
 ## Y
 
