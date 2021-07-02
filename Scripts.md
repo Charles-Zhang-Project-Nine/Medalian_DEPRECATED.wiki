@@ -25,3 +25,4 @@ To solve the problem of writing multiple consonants together, Medalian script us
 # Elements
 
 * Instead of denoting consonants with hadash, which are too many, we should instead indicate vowels with hadash.
+* We can always demand, and thus constraint pronunciation this way, that all syllables are a "single constant + a single vowel", and the writing order is indeed from left to right, however, vowels are denoted to the left to the consonants, either above or below "the path". For instance, Medala is written  thus as M-D-L as solid parts of the parts, and e-a-a denoted to the left of those consonants, this way preserving a similar structure to original vowel-first structure (this is also similar to Hebrew having vowels either above or below a consonant). Now to solve the issue with vowel-endings sound like Japanese, we allow vowels to directly incorporate consonant sounds, like in Chinese, or simply allow an additional consonants to be written without a vowel.
