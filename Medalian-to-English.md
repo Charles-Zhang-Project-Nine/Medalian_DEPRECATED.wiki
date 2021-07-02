@@ -24,7 +24,7 @@ fepulangs (fepulans; 弗普郎斯) fe3pu1lang5s1 fe5pu1langs1: (Noun) Name of th
 
 ## H
 
-hadash: (Noun) The ticks and strokes above and below Medalian script to indicate consonants.
+hadash: (Noun) The ticks and strokes above and below Medalian script to indicate consonants/vowels, like dagesh in Hebrew.
 
 hinaini nanoa ti [phrase]: This much of
 
