@@ -17,7 +17,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | in | ɪ/i̯ | | As in "/in/" |
 | o | o | | As in "/o/pen" |
 | ou | ö | /ø/? or /œ/? | As in "/oh/" or letter "O" |
-| on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/" |
+| on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | u | u | | As in "c/oo/l" |
 | ui | ui | | As in "/we/" |
 | yu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
