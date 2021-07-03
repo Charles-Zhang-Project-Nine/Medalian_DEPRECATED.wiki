@@ -118,6 +118,8 @@ person. [Noun] hasa (individual)
 
 she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
 
+speak. [Verb] ciia (ci-i-a)
+
 square. [Noun] ikuna
 
 squared, squared-shaped, square-like. [Adjective] ikunai
