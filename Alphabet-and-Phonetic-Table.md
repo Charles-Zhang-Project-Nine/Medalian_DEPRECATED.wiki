@@ -28,6 +28,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | --- | --- | --- | --- |
 | b | b | | As in "/b/ank" |
 | c/ci | ç | | As in "菜" |
+| ch | ɕ | | As in "/ch/ance" or "吃" |
 | d | d | | As in "/d/are" |
 | dg | ʒ | | As in "fri/dg/e" |
 | g | g | | As in "/g/as" |
