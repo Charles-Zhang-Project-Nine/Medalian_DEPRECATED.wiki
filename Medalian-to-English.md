@@ -2,9 +2,13 @@
 
 a-i (a2i5): Body
 
+aita: (Determiner) What
+
 ah (a): (Exclamation) Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
 
 ## C
+
+chamdən [Phrase]: "chamdən ..." - Declare something as true.
 
 cmui: Slow
 
@@ -38,6 +42,8 @@ lafuria/lafurai: (Noun) spouse, love-for-life.
 
 ## M
 
+mangyon [Phrase]: "manyon wa ... sia?" - Questioning validity of some subject, i.e. is something true? 
+
 Miah (Mia, Mi5a1, 米亚): (Noun) Space-age expeditionary branch of Medalian development, seeking to unite and reach The Seed and broadcast knowledge of the common ancestry.
 
 Minbi Eyok: A local form of close combat on Kai, developed by master Min (Ming).
@@ -61,6 +67,8 @@ Samufa/Sasamu: (Noun) A circular-shaped written Medalian script; Used in religio
 sika (ska, syika):
 
 sarika (sa2ri4ka3): (Noun) Undertake, project, mission, development plan. E.g. Mu ti sarika (My project).
+
+so (so5) [Phrase]: Is it true? A full version would be (depending on circumstance): E.g. Mangyon wa o chamdən aita i o ciia nayo sia? (Is what you just said true? `<Questioning> True What You Just Said`)
 
 ## X
 
