@@ -84,6 +84,6 @@ yu - yukir
 
 Notice that full, formal pronunciation annotation using Medalian alphabet phonetics can be done as illustrated in the below example:
 
-עִבְרִית, ivrit, _ävəritə.
+עִבְרִית, ivrit, _ävəritə, _ä2və2ri4tə1.
 
 (Medalian) Words in this case are not romanized.
