@@ -26,7 +26,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
-| - | - | | Voiceless, used to start a vowel. |
+| _ | _ | | Voiceless, used to start a vowel. |
 | b | b | | As in "/b/ank" |
 | c/ci | ç | | As in "菜" |
 | ch | ɕ | | As in "/ch/ance" or "吃" |
@@ -79,3 +79,11 @@ on - ontai
 yu - yukir  
 ə - ədu  
 ζ - ζta  
+
+# Method
+
+Notice that full, formal pronunciation annotation using Medalian alphabet phonetics can be done as illustrated in the below example:
+
+עִבְרִית, ivrit, _ävəritə.
+
+(Medalian) Words in this case are not romanized.
