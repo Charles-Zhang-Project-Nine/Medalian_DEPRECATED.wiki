@@ -43,6 +43,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | t | t | | As in "/t/ower" |
 | th/zv | ʑ | | As in "/z/eus" |
 | zt | ð | | As in "/th/us" |
+| v | v | | As in "/v/ase" |
 | w | w | | As in "/w/hat", it's like the shorter version of vowel "u" |
 | xi | x | | As in "吸" |
 | y | ʝ | | As in "/y/es", it's like the shorter version of vowel "i" |
