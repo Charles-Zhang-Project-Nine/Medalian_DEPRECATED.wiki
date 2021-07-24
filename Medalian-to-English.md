@@ -22,6 +22,10 @@ Doita: Medalian Queen, 多依塔/天来女王/珺
 
 əhou ə1hou5
 
+## E
+
+etra: (Noun) lexicographer, people who make dictionaries
+
 ## F
 
 fepulangs (fepulans; 弗普郎斯) fe3pu1lang5s1 fe5pu1langs1: (Noun) Name of the legendary creator of the universe.
