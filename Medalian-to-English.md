@@ -24,7 +24,7 @@ Doita: Medalian Queen, 多依塔/天来女王/珺
 
 ## E
 
-etra: (Noun) lexicographer, people who make dictionaries
+etra/echua: (Noun) lexicographer, people who make dictionaries
 
 ## F
 
