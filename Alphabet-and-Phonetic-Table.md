@@ -42,6 +42,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | s | s | | As in "/s/pan" |
 | sh | ʂ | | As in "/sh/rine" |
 | t | t | | As in "/t/ower" |
+| tr | ɹ | /tɹ/ | As in "ex/tr/a" or "ex/tr/ude" |
 | th/zv | ʑ | | As in "/z/eus" |
 | zt | ð | | As in "/th/us" |
 | v | v | | As in "/v/ase" |
