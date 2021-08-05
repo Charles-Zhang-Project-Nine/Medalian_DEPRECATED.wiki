@@ -34,6 +34,8 @@ die. [Verb] ("Stop-Existing"; In Medalian culture, there is no after-life; Peopl
 
 distant. [Adjective] osmai
 
+drink. [Verb] pis
+
 ## E
 
 effort. [Noun] ifainio
