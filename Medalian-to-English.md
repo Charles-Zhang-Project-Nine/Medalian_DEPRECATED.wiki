@@ -42,11 +42,15 @@ Kaians/Kainians: (Noun) All those people originate from Kai, or sometimes those 
 
 kor: For, towards, give. E.g. Da kor ita sarakiu (from saru) uni putica. I bought a gift for you.
 
+kuma: (Noun) Machine.
+
 ## L
 
 lafuria/lafurai: (Noun) spouse, love-for-life.
 
 ## M
+
+ma: (Noun) Water.
 
 mangyon [Phrase]: "manyon wa ... sia?" - Questioning validity of some subject, i.e. is something true? 
 
@@ -65,6 +69,10 @@ mulei: (Noun)
 nufei: (Noun)
 
 numa: (Noun) Punctuation.
+
+## P
+
+pis: (Verb) Drink.
 
 ## S
 
