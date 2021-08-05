@@ -2,6 +2,10 @@
 
 a-i (a2i5): Body
 
+ada: (Noun) Solid
+
+adama: (Noun) Solid drinks
+
 aita: (Determiner) What
 
 ah (a): (Exclamation) Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
@@ -65,6 +69,8 @@ mui: Quiet, mute, dumb.
 mulei: (Noun)
 
 ## N
+
+nima: (Noun) Drinks (juice, soft drinks, etc.); "Water" is "ma".
 
 nufei: (Noun)
 
