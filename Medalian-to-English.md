@@ -38,6 +38,8 @@ hinaini nanoa ti [phrase]: This much of
 
 ## K
 
+Kaians/Kainians: (Noun) All those people originate from Kai, or sometimes those who are currently born and living on Kai.
+
 kor: For, towards, give. E.g. Da kor ita sarakiu (from saru) uni putica. I bought a gift for you.
 
 ## L
