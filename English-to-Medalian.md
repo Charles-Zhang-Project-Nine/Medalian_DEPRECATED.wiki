@@ -34,6 +34,8 @@ die. [Verb] ("Stop-Existing"; In Medalian culture, there is no after-life; Peopl
 
 distant. [Adjective] osmai
 
+drink. [Noun] nima (Juice, Soft drinks, etc.) 饮料
+
 drink. [Verb] pis
 
 ## E
@@ -119,6 +121,8 @@ person. [Noun] hasa (individual)
 ## S
 
 she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
+
+solid. [Noun] ada
 
 speak. [Verb] ciia (ci-i-a)
 
