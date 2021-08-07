@@ -2,9 +2,11 @@
 
 age. [Noun] muda
 
-a lot. [Adjective] ak (ark)
+a lot. [Adjective] ak (ark), ak-, amu, amu-
 
 anal. [Adjective] ruri
+
+animal. [Noun] lala
 
 anus. [Noun] ru, rura
 
@@ -30,11 +32,15 @@ buy. [Verb] saru
 
 ## C
 
+circle. [Noun] amufa
+
 clock. [Noun] uma
 
 cold. [Adjective] freti
 
 collection. [Noun] sema
+
+cube. [Noun] anida; From ana (number 8) and ada.
 
 ## D
 
@@ -52,7 +58,7 @@ drink. [Verb] pis
 
 ## E
 
-effort. [Noun] ifainio
+effort. [Noun] ifainio -> ifinito
 
 evil. [Adjective] zilo
 
@@ -63,6 +69,10 @@ family. [Noun] semola
 fight. [Noun] eika
 
 fight. [Verb] eyaku
+
+forget. [Verb] obida
+
+forgive. [Verb] pari; From parde and kiri
 
 fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
 
@@ -102,9 +112,15 @@ language. [Noun] paliasa, paliasalu
 
 like. [Verb] dailu (want, desire)
 
+lose. [Verb] pardei
+
 love. [Verb] pulietu (strong passion)
 
-## Miss
+## M
+
+many. [Adjective] ak, ak-, amu, amu-
+
+memory. [Noun] kiri
 
 miss. [Verb] sꝍniekə 
 
@@ -113,6 +129,8 @@ Medalian language. [Noun] Mədaliasa
 Medalian script. [Noun] Xilika, Uensuri
 
 Medalian circular script. [Noun] Samufa
+
+moving. [Adjective] la
 
 ## N
 
@@ -136,7 +154,13 @@ people. [Noun] medala (Medalian people)
 
 person. [Noun] hasa (individual)
 
+planet. [Noun] lamuda
+
 precious. [Adjective] mesi
+
+## R
+
+remember. [Verb] kiramu (more like "recite") 
 
 ## S
 
@@ -145,6 +169,8 @@ she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
 solid. [Noun] ada
 
 speak. [Verb] ciia (ci-i-a)
+
+sphere. [Noun] amuda
 
 square. [Noun] ikuna
 
@@ -173,6 +199,8 @@ together. [Adjective] semoi
 tomb. [Noun] kapla (also means resting place, used both for the live and dead)
 
 treasure. [Noun] akmeda
+
+triangle. [Noun] inafa
 
 ## W
 
