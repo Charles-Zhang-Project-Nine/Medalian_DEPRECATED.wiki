@@ -2,6 +2,8 @@
 
 age. [Noun] muda
 
+a lot. [Adjective] ak (ark)
+
 anal. [Adjective] ruri
 
 anus. [Noun] ru, rura
@@ -66,7 +68,11 @@ fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
 
 ## G
 
+gem. [Noun] meda; From mesi and peda; Different from Medala (may or may not be related)
+
 gift. [Noun] putica
+
+good. [Adjective] heloupə
 
 government. [Noun] frika, freka
 
@@ -130,6 +136,8 @@ people. [Noun] medala (Medalian people)
 
 person. [Noun] hasa (individual)
 
+precious. [Adjective] mesi
+
 ## S
 
 she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
@@ -143,6 +151,8 @@ square. [Noun] ikuna
 squared, squared-shaped, square-like. [Adjective] ikunai
 
 stink. [Noun] nangmu
+
+stone. [Noun] peda
 
 ## T
 
@@ -161,6 +171,8 @@ to. [] e (yes, a single sound; E.g. a letter to someone)
 together. [Adjective] semoi
 
 tomb. [Noun] kapla (also means resting place, used both for the live and dead)
+
+treasure. [Noun] akmeda
 
 ## W
 
