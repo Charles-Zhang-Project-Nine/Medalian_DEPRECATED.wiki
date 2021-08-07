@@ -12,7 +12,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | ang | ɑ | | As in "nu/an/ce"| 
 | e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
-| ε | ε/ə | | |
+| ε | ε/ə | | As in "pip/e/" |
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯ | | As in "/in/" |
 | o | o | | As in "/oh/" or letter "O" |
