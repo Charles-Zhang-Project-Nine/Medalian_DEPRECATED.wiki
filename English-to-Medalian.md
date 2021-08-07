@@ -2,6 +2,12 @@
 
 age. [Noun] muda
 
+anal. [Adjective] ruri
+
+anus. [Noun] ru, rura
+
+ass. [Noun] nangka
+
 ## B
 
 badge. [Noun] nakona
@@ -30,9 +36,13 @@ collection. [Noun] sema
 
 ## D
 
+devil. [Noun] zimu; From zilo.
+
 die. [Verb] ("Stop-Existing"; In Medalian culture, there is no after-life; People cherish the living)
 
 distant. [Adjective] osmai
+
+door. [Noun] ka
 
 drink. [Noun] nima (Juice, Soft drinks, etc.) 饮料
 
@@ -41,6 +51,8 @@ drink. [Verb] pis
 ## E
 
 effort. [Noun] ifainio
+
+evil. [Adjective] zilo
 
 ## F
 
@@ -129,6 +141,8 @@ speak. [Verb] ciia (ci-i-a)
 square. [Noun] ikuna
 
 squared, squared-shaped, square-like. [Adjective] ikunai
+
+stink. [Noun] nangmu
 
 ## T
 
