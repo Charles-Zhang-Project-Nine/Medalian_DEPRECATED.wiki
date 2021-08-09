@@ -20,7 +20,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | u | u | | As in "c/oo/l" |
 | ui | ui | | As in "/we/" |
-| yu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
+| yu/iu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
 
 # Consonants
 
