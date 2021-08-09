@@ -98,6 +98,8 @@ grouped. [Adjective] semi
 
 he. [Noun, Pronoun] on, ida, amida (differentiation, don't use with "-i")
 
+high. [Adjective] pit, same as "tall"
+
 house. [Noun] weka
 
 ## I 
@@ -189,6 +191,8 @@ stink. [Noun] nangmu
 stone. [Noun] peda
 
 ## T
+
+tall. [Adjective] pit, same as "high"
 
 temple. [Noun] darm (temple in general), doitan (specialized form built for Medalian Queens)
 
