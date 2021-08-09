@@ -112,6 +112,8 @@ language. [Noun] paliasa, paliasalu
 
 like. [Verb] dailu (want, desire)
 
+liquid. [Noun] ama
+
 lose. [Verb] pardei
 
 love. [Verb] pulietu (strong passion)
@@ -203,6 +205,8 @@ treasure. [Noun] akmeda
 triangle. [Noun] inafa
 
 ## W
+
+water. [Noun] ma
 
 what. [Noun] uma
 
