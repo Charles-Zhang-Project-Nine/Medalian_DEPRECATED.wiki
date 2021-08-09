@@ -2,6 +2,8 @@
 
 age. [Noun] muda
 
+air. [Noun] fangpun
+
 a lot. [Adjective] ak (ark), ak-, amu, amu-
 
 anal. [Adjective] ruri
@@ -77,6 +79,8 @@ forgive. [Verb] pari; From parde and kiri
 fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
 
 ## G
+
+gas. [Noun] pun
 
 gem. [Noun] meda; From mesi and peda; Different from Medala (may or may not be related)
 
