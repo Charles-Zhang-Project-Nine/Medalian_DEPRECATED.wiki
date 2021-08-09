@@ -124,6 +124,8 @@ love. [Verb] pulietu (strong passion)
 
 ## M
 
+man. [Noun] mela (man, medalian man)
+
 many. [Adjective] ak, ak-, amu, amu-
 
 memory. [Noun] kiri
@@ -215,6 +217,8 @@ water. [Noun] ma
 what. [Noun] uma
 
 wind. [Noun] fula
+
+woman. [Noun] dela (woman, medalian woman; Notice it's dela not dala)
 
 world. [Noun] ailad
 
