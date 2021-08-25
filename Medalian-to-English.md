@@ -90,6 +90,10 @@ sarika (sa2ri4ka3): (Noun) Undertake, project, mission, development plan. E.g. M
 
 so (so5) [Phrase]: Is it true? A full version would be (depending on circumstance): E.g. Mangyon wa o chamdən aita i o ciia nayo sia? (Is what you just said true? `<Questioning> True What You Just Said`)
 
+## U
+
+ufang
+
 ## X
 
 xisaci: broad, large, expansive
