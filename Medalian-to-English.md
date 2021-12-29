@@ -1,3 +1,7 @@
+## Misc Bag
+
+* ???: some word that means both created personally (原创) and the essential aspects (根本). (idea from) "Original" actually means the earlier/original idea, yet also means created "independently". This reminds me per Making Architecture how in order to create original work, we should look into what people actually/originally wanted.
+
 ## A
 
 a-i (a2i5): Body
