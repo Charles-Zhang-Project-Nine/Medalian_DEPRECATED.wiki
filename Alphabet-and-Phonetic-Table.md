@@ -45,7 +45,7 @@ Below table is for quick copy-paste:
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | a | a | | As in "/ah/" |
-| ai | ä | | As in "/ey/e"; Not the same as "a-i" |
+| ai | æ | | As in "/ey/e"; Not the same as "a-i" |
 | an | η | | As in "/an/"|
 | ang | ɑ | | As in "nu/an/ce"| 
 | e | e | | As in "m/e/lon" |
@@ -54,7 +54,7 @@ Below table is for quick copy-paste:
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯ | | As in "/in/" |
 | o | o | | As in "/oh/" or letter "O" |
-| ou | ö | /ø/? or /œ/? | As in "/o/pen" |
+| ou | ơ | /ø/? or /œ/? | As in "/o/pen" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | u | u | | As in "c/oo/l" |
 | ui | ui | | As in "/we/" |
@@ -123,6 +123,8 @@ yu - yukir
 
 Notice that full, formal pronunciation annotation using Medalian alphabet phonetics can be done as illustrated in the below example:
 
-עִבְרִית, ivrit, _ävəritə, _ä2və2ri4tə1.
+עִבְרִית, ivrit, _ævəritə, _æ2və2ri4tə1. (Pending update, the use of _ here looks weird; Also the tone numbering of this looks 0-indexed and should increment by 1)
 
-(Medalian) Words in this case are not romanized.
+(Medalian) Words in this case are not romanized. (What words?)
+
+A note on romanization: Sometimes to distinguish between potential sound confusion in terms of romanized writing for things like `a`, `a-i` (`a` followed by a `i`) and `ai` (in Medalian script it's written as a single letter so there is no such confusion), we can insert a `j` letter: e.g. When the word "Taima" should actually be pronounced as "Ta-i-ma" rather than "Tai-ma", we can write as "Tajima".
