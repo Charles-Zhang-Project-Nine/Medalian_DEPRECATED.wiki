@@ -1,5 +1,7 @@
 **tau** /tau/ [tɔɫ] *to, to5* (是; ) *ca 370 KYA*: \<**Verb**\> Be, true, is, yes | Grammar
 
+**Tajima** /ta-i-ma/ [] *Tajïma* (大山) *ca 370 KYA*: \<**Noun**\> Mountain | Landscape
+
 **ti** // [] *ti, ti4, ti1* (的; の) *ca 370 KYA*: \<**Preposition**\> Of, from, or about | Grammar
 
 &nbsp;&nbsp;&nbsp;&nbsp;Usage: Notice that *Doita ti Medala* = *Medala ti Doita* = *Medalai Doita* - those are exactly the same except that, in the former cases the inclusive relation is deduced from the context based on which word is "*bigger*" or "*smaller*", while in the latter case **a noun follows an adjective**. However, in the case of a **three-or-more-piece relation**, the order of flow must be consistent to avoid confusion - e.g. to describe "The throne of the queen of Medala", we use either "negia ti doita ti Medala" or "Medala ti doita ti negia" (both equivalent as *Medalai doitai negia*). Conventionally (i.e. in formal writing), smaller concepts are put first, unless for emphasis purpose.
