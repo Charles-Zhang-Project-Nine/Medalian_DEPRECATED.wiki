@@ -2,6 +2,44 @@
 
 Any change in accent (声调) can be classified as either: 1) Variation in pronunciation (while making the sound); 2) Difference in duration; 3) Difference in "tone" (as in music).
 
+**5-Tone System**
+
+Each vowel sound in Medalian can produce 5 tones: light-quick tone (1), lower tone (2), default tone (3), higher tone (4), and high pitch tone (5).
+Using vowel `a` as an example, there are two ways to denote its tone: aipou - a1ipou, a2ipou, a3ipou, a4ipou, a5ipou.
+Here is another way to use a single symbol to represent the same notation: medala - medala, mêdala, mëdala, médala, mèdala.
+
+In general, with a few exceptions, tonal differences do not differentiate meaning of words.
+
+Below table is for quick copy-paste:
+
+| Letter | Accented Letter |
+| --- | --- |
+| a1 | a |
+| a2 | â |
+| a3 | ä |
+| a4 | á |
+| a5 | à |
+| i1 | i |
+| i1 | î |
+| i1 | ï |
+| i1 | í |
+| i1 | ì |
+| u1 | u |
+| u1 | û |
+| u1 | ü |
+| u1 | ú |
+| u1 | ù |
+| e1 | e |
+| e2 | ê |
+| e3 | ë |
+| e4 | é |
+| e5 | è |
+| o1 | o |
+| o2 | ô |
+| o3 | ö |
+| o4 | ó |
+| o5 | ò |
+
 # Vowels
 
 | Romanization | Syllable | Pronunciation | Note |
