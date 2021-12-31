@@ -127,4 +127,4 @@ Notice that full, formal pronunciation annotation using Medalian alphabet phonet
 
 (Medalian) Words in this case are not romanized. (What words?)
 
-A note on romanization: Sometimes to distinguish between potential sound confusion in terms of romanized writing for things like `a`, `a-i` (`a` followed by a `i`) and `ai` (in Medalian script it's written as a single letter so there is no such confusion), we can insert a `j` letter: e.g. When the word "Taima" should actually be pronounced as "Ta-i-ma" rather than "Tai-ma", we can write as "Tajima".
+A note on romanization: Sometimes to distinguish between potential sound confusion in terms of romanized writing for things like `a`, `a-i` (`a` followed by a `i`) and `ai` (in Medalian script it's written as a single letter so there is no such confusion), we can insert a `j` letter: e.g. When the word "Taima" should actually be pronounced as "Ta-i-ma" rather than "Tai-ma", we can write as "Tajima" (notice this creates an "i" sound that's not as strong or as long as if it was written as "Tayima").
