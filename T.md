@@ -1,6 +1,8 @@
 **tau** /tau/ [tɔɫ] *to, to5* (是; ) *ca 370 KYA*: \<**Verb**\> Be, true, is, yes | Grammar
 
-**Tajima** /ta-i-ma/ [] *Tajïma* (大山) *ca 370 KYA*: \<**Noun**\> Mountain | Landscape
+**tajima** /ta-i-ma/ [] *tajïma* (大山) *ca 370 KYA*: \<**Noun**\> Mountain | Landscape
+
+&nbsp;&nbsp;&nbsp;&nbsp;Example: *Fùji Tajïma*, Mount Fuji.
 
 **ti** // [] *ti, ti4, ti1* (的; の) *ca 370 KYA*: \<**Preposition**\> Of, from, or about | Grammar
 
