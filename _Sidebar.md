@@ -37,6 +37,11 @@
   * [[X]]
   * [[Y]]
   * [[Z]]
+</details>
+
+<details>
+  <summary>Dictionary</summary>
+
   * [[English to Medalian]]
   * [[Medalian to English]]
 </details>
