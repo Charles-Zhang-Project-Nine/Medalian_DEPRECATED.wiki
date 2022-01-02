@@ -52,7 +52,7 @@ Below table is for quick copy-paste:
 | ei | ζ | /eɪ/ | As in "h/ay/" |
 | en | | | As in "h/en/ry" |
 | ε | ε/ə | | As in "pip/e/" |
-| εn | | | As in "恩" |
+| εn | | | As in "恩" or "monut/ain/" |
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯ | | As in "/in/" |
 | o | o | | As in "/oh/" or letter "O" |
