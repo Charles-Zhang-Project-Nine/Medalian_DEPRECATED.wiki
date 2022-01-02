@@ -47,10 +47,12 @@ Below table is for quick copy-paste:
 | a | a | | As in "/ah/" |
 | ai | æ | | As in "/ey/e"; Not the same as "a-i" |
 | an | η | | As in "/an/"|
-| ang | ɑ | | As in "nu/an/ce"| 
+| ang | ɑ | | As in "nu/an/ce" or "s/un/"| 
 | e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
+| en | | | As in "h/en/ry" |
 | ε | ε/ə | | As in "pip/e/" |
+| εn | | | As in "恩" |
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯ | | As in "/in/" |
 | o | o | | As in "/oh/" or letter "O" |
@@ -58,6 +60,7 @@ Below table is for quick copy-paste:
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | u | u | | As in "c/oo/l" |
 | ui | ui | | As in "/we/" |
+| un | | | As in "昆" |
 | yu/iu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
 
 # Consonants
