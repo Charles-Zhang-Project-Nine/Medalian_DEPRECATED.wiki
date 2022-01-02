@@ -168,6 +168,10 @@ planet. [Noun] lamuda
 
 precious. [Adjective] mesi
 
+## Q
+
+queen. [Noun] kun
+
 ## R
 
 remember. [Verb] kiramu (more like "recite") 
