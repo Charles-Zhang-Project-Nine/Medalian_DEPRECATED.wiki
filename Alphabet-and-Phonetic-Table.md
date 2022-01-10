@@ -61,7 +61,7 @@ Below table is for quick copy-paste:
 | u | u | | As in "c/oo/l" |
 | ui | ui | | As in "/we/" |
 | un | | | As in "昆" |
-| yu/iu | ü | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
+| yu/iu | ü/v | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
 
 # Consonants
 
