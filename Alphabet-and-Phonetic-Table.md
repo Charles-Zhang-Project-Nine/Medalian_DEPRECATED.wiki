@@ -55,8 +55,8 @@ Below table is for quick copy-paste:
 | εn | | | As in "恩" or "monut/ain/" |
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯ | | As in "/in/" |
-| o | o | | As in "/oh/" or letter "O" |
-| ou | ơ | /ø/? or /œ/? | As in "/o/pen" |
+| o | o | | As in "/o/ut" |
+| ou | ơ | /ø/? or /œ/? | As in "/o/pen", "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | u | u | | As in "c/oo/l" |
 | ui | ui | | As in "/we/" |
