@@ -92,7 +92,7 @@ Below table is for quick copy-paste:
 | y | ʝ | | As in "/y/es", it's like the shorter version of vowel "i" |
 | z | ʐ | | As in "赞" |
 
-* Notice in Cantonese they also have gw and kw which is effective gu-(a) and qu-(a).
+* Notice in Cantonese they also have gw and kw which is effective gu-(ε) and qu-(ε).
 
 # Biliteral 
 
