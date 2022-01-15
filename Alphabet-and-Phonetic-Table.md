@@ -82,7 +82,7 @@ Below table is for quick copy-paste:
 | r | r | | As in "/r/eason" |
 | s | s | | As in "/s/pan" |
 | sth | ṡ | | As in "/s/ean", non-aspirated |
-| sh | ʂ | | As in "/sh/rine", aspirated |
+| sh | ʂ | /ʃ/ | As in "/sh/rine", aspirated |
 | t | t | | As in "/t/ower" |
 | tr | ɹ | /tɹ/ | As in "ex/tr/a" or "ex/tr/ude" |
 | th/zv | ʑ | | As in "/z/eus" |
