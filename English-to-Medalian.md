@@ -46,6 +46,8 @@ cube. [Noun] anida; From ana (number 8) and ada.
 
 ## D
 
+desert. [Noun] PENDING
+
 devil. [Noun] zimu; From zilo.
 
 die. [Verb] ("Stop-Existing"; In Medalian culture, there is no after-life; People cherish the living)
@@ -57,6 +59,8 @@ door. [Noun] ka
 drink. [Noun] nima (Juice, Soft drinks, etc.) 饮料
 
 drink. [Verb] pis
+
+dry. [Adjective] PENDING
 
 ## E
 
@@ -113,6 +117,8 @@ intellectural. [Noun] uaikni (smart)
 it. [Noun, Pronoun] hena, ima
 
 ## L
+
+land. [Noun] PENDING
 
 language. [Noun] paliasa, paliasalu
 
