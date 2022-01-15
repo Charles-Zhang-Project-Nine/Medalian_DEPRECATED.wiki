@@ -75,6 +75,7 @@ Below table is for quick copy-paste:
 | dg | ʒ | | As in "fri/dg/e" |
 | g | g | | As in "/g/as" |
 | h | h | | As in "/h/elp" |
+| l| l | | As in "/l/and" |
 | k | k | | As in "/c/an" |
 | m | m | /m/ | As in "/m/other" |
 | n | n | | As in "/N/ame" |
