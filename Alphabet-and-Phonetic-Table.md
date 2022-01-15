@@ -45,7 +45,7 @@ Below table is for quick copy-paste:
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | a | a | | As in "/ah/" |
-| ai | æ | | As in "/ey/e"; Not the same as "a-i" |
+| ai | æ | | As in "/ey/e"; Not the same as "a-i"; Similar to (but not exactly the same) capital letter "I" |
 | an | η | | As in "/an/"|
 | ang | ɑ | | As in "nu/an/ce" or "s/un/"| 
 | e | e | | As in "m/e/lon" |
