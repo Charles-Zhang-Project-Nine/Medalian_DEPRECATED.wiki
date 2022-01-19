@@ -232,7 +232,7 @@ water. [Noun] ma
 
 what. [Noun] uma
 
-wind. [Noun] fula
+wind. [Noun] fula, hafusa
 
 woman. [Noun] dela (woman, medalian woman; Notice it's dela not dala)
 
