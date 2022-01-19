@@ -50,7 +50,7 @@
   <summary>Topic</summary>
 
   * [[Cladogram of Kai-Originated Species]]
-  * [[Medalian Solar System]]
+  * [[Medalian Solar System|https://github.com/chaojian-zhang/ProjectNine_Rev1/discussions/37]]
   * [[Nations of Kai]]
 </details>
 
