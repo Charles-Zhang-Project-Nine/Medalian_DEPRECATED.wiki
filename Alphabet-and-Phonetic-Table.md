@@ -50,24 +50,49 @@ Below table is for quick copy-paste:
 | ang | ɑ | | As in "nu/an/ce" or "s/un/"| 
 | e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
-| en | | | As in "h/en/ry" |
+| en | ɜ | | As in "h/en/ry" |
 | ε | ε/ə | | As in "pip/e/" |
-| εn | | | As in "恩" or "monut/ain/" |
+| εn | ɘ | | As in "恩" or "monut/ain/" |
 | i | i | | As in "s/ea/" |
-| in | ɪ/i̯ | | As in "/in/" |
+| in | ɪ/i̯/ʩ | | As in "/in/" |
 | o | o | | As in "/o/ut" |
 | ou | ơ | /ø/? or /œ/? | As in "/o/pen", "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | u | u | | As in "c/oo/l" |
-| ui | ui | | As in "/we/" |
-| un | | | As in "昆" |
+| ui | ⴢ | | As in "/we/" |
+| un | ɲ | | As in "昆" |
 | yu/iu | ü/v | | As in "/y/o/u/" or "/yu/suf" or "/yu/ri" or letter "U" |
+
+**Phoneme Vowels**
+
+One may understand the following simply as long vs short vowels, but when it comes to construction of words, the real difference is whether things can still be spoken and sound like a single [YY](https://github.com/Charles-Zhang-Project-Nine/Medalian/blob/main/Studies/Draft%20-%20System%20Glyphs%20Prototype.md).
+
+| Root| Short Form | YY Form |
+| --- | --- | --- |
+| a | -a | _a, aa |
+| æ | -æ | _æ |
+| η | -η | _η |
+| ɑ | -ɑ (e.g. -uɑ) | _ɑ |
+| e | -e (e.g. ue) | _e, ee |
+| ζ | -ζ | _ζ |
+| en | -ɜ | _ɜ |
+| ə | -ə | _ə |
+| ɘ | -ɘ | _ɘ |
+| i | -i | _i, yi |
+| ʩ | -ʩ | _ʩ |
+| o | -o | _o, wo |
+| ơ | -ơ | _ơ |
+| ꝍ | -ꝍ | _ꝍ |
+| u | -u | _u, wu |
+| ⴢ | N/A | _ⴢ |
+| ɲ | -ɲ | _ɲ |
+| ü | -ü (e.g. iu) | _ü, yu |
 
 # Consonants
 
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
-| _ | _ | | Voiceless, used to start a vowel. |
+| _ | _ | | Voiceless, used to start a vowel (e.g. "long form" of a vowel). |
 | b | b | | As in "/b/ank" |
 | c/ci | ç | | As in "菜" |
 | ch | ɕ | | As in "/ch/ance" or "吃" |
