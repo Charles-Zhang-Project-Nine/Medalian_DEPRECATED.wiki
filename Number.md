@@ -63,9 +63,9 @@ Unless a number is enunciated individually, whenever a number is used to describ
 | 0 | (formal) ounani -> ꝍni |
 | 1 | (formal) unani -> uni |
 | 2 | (formal) funani -> fyuni |
-| 3 | (formal) inani - ini |
-| 4 | (formal) enani - eni |
-| 5 | (formal) penani - peni |
+| 3 | (formal) inani -> ini/ili |
+| 4 | (formal) enani -> eni |
+| 5 | (formal) penani -> peni |
 | 6 | (formal) kanani -> kani |
 | 7 | (formal) nanani |
 | 8 | (formal) anani -> ani |
