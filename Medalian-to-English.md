@@ -24,7 +24,7 @@ chanmui. [Adjective] Eternal, everlasting
 
 ## D
 
-Doita: Medalian Queen, 多依塔/天来女王/珺
+Doita. [Noun] Medalian Queen {多依塔/天来女王/珺}
 
 ## Ə
 
