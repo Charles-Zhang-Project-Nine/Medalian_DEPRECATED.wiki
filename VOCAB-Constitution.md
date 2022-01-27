@@ -11,6 +11,7 @@ Conventions:
   <summary>Entries</summary>
 
   * [[VOCAB Etymology]]
+  * [[Medalian Language Roots]]
 </details>
 
 <details>
