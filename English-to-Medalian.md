@@ -102,6 +102,8 @@ grouped. [Adjective] semi
 
 he. [Noun, Pronoun] on, ida, amida (differentiation, don't use with "-i")
 
+here. [Noun] (formal) ita, ista; Official: ita
+
 high. [Adjective] pit, same as "tall"
 
 house. [Noun] weka
