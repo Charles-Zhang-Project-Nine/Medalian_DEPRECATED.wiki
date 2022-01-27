@@ -4,23 +4,23 @@
 
 ## A
 
-a-i (a2i5): Body
+a-i [a2i5]. [Noun] Body
 
-ada: (Noun) Solid
+ada. [Noun] Solid
 
-adama: (Noun) Solid drinks
+adama. [Noun] Solid drinks
 
-aita: (Determiner) What
+aita. [Determiner] What
 
-ah (a): (Exclamation) Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
+ah (a). [Exclamation] "Ah!": Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
 
 ## C
 
-chamdən [Phrase]: "chamdən ..." - Declare something as true.
+chamdən. [Phrase] "chamdən ...": Declare something as true.
 
-cmui: Slow
+cmui. [Adjective] Slow
 
-chanmui: Eternal, everlasting
+chanmui. [Adjective] Eternal, everlasting
 
 ## D
 
