@@ -53,6 +53,7 @@
   * [[Cladogram of Kai-Originated Species]]
   * [[Medalian Solar System|https://github.com/chaojian-zhang/ProjectNine_Rev1/discussions/37]]
   * [[Nations of Kai]]
+  * [[VOCAB Constitution]]
 </details>
 
 <details>
