@@ -115,6 +115,8 @@ good. [Adjective] heloupə
 
 government. [Noun] frika, freka
 
+great. [Adjective] ouda, oda
+
 group. [Noun] sema
 
 grouped. [Adjective] semi
