@@ -3,7 +3,7 @@
 <details>
   <summary>Entries</summary>
 
-  * [[Etymology]]
+  * [[VOCAB - Etymology]]
 </details>
 
 <details>
