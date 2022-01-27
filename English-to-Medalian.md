@@ -202,7 +202,7 @@ square. [Noun] ikuna
 
 squared, squared-shaped, square-like. [Adjective] ikunai
 
-start. [Verb] ðakutek -> ðakek
+start. [Verb] ðakutek -> ðakek -> zkek
 
 stink. [Noun] nangmu
 
