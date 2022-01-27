@@ -31,7 +31,9 @@
 
 ## Daily
 
-* (a)a: Big
+* (a)a: Big. "ai (big, adjective)".
+* gab: Giant, Gigantic. "gabi".
+* mah: Small. "mahi".
 
 ## Nature
 
