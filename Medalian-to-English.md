@@ -100,6 +100,14 @@ so {so5}. [Phrase]: Is it true? A full version would be (depending on circumstan
 
 ufang
 
+## V
+
+## W
+
 ## X
 
 xisaci. [Adjective] broad, large, expansive
+
+## Y
+
+yili {ili}. [Adjective] pretty/fabulous. "ilia!"
