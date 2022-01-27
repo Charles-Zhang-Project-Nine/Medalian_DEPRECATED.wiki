@@ -152,7 +152,7 @@ it. [Noun, Pronoun] hena, ima
 
 land. [Noun] PENDING
 
-language. [Noun] paliasa, paliasalu
+language. [Noun] paliasa, paliasalu -> palia, palasu, pausu
 
 like. [Verb] dailu (want, desire)
 
