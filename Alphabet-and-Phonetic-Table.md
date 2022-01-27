@@ -73,7 +73,7 @@ One may understand the following simply as long vs short vowels, but when it com
 | æ | -æ | _æ |
 | η | -η | _η |
 | ɑ | -ɑ (e.g. -uɑ) | _ɑ |
-| e | -e (e.g. ue) | _e, ee |
+| e | -e (e.g. -ue) | _e, ee |
 | ζ | -ζ | _ζ |
 | en | -ɜ | _ɜ |
 | ə | -ə | _ə |
@@ -86,7 +86,7 @@ One may understand the following simply as long vs short vowels, but when it com
 | u | -u | _u, wu |
 | ⴢ | N/A | _ⴢ |
 | ɲ | -ɲ | _ɲ |
-| ü | -ü (e.g. iu) | _ü, yu |
+| ü | -ü (e.g. -iu) | _ü, yu |
 
 # Consonants
 
