@@ -88,13 +88,13 @@ pis: (Verb) Drink.
 
 ## S
 
-Samufa/Sasamu: (Noun) A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
+Samufa/Sasamu. [Noun]: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
-sika (ska, syika):
+sika {ska, syika}:
 
-sarika (sa2ri4ka3): (Noun) Undertake, project, mission, development plan. E.g. Mu ti sarika (My project).
+sarika {sa2ri4ka3}. [Noun] Undertake, project, mission, development plan. E.g. Mu ti sarika (My project).
 
-so (so5) [Phrase]: Is it true? A full version would be (depending on circumstance): E.g. Mangyon wa o chamdən aita i o ciia nayo sia? (Is what you just said true? `<Questioning> True What You Just Said`)
+so {so5}. [Phrase]: Is it true? A full version would be (depending on circumstance) - E.g. Mangyon wa o chamdən aita i o ciia nayo sia? (Is what you just said true? `<Questioning> True What You Just Said`)
 
 ## U
 
@@ -102,4 +102,4 @@ ufang
 
 ## X
 
-xisaci: broad, large, expansive
+xisaci. [Adjective] broad, large, expansive
