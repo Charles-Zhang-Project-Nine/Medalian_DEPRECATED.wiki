@@ -1,4 +1,5 @@
-## A
+<details>
+	<summary>A</summary>
 
 age. [Noun] muda
 
@@ -14,7 +15,10 @@ anus. [Noun] ru, rura
 
 ass. [Noun] nangka
 
-## B
+</details>
+
+<details>
+	<summary>B</summary>
 
 badge. [Noun] nakona
 
@@ -32,7 +36,10 @@ building. [Noun] meiya, weka
 
 buy. [Verb] saru
 
-## C
+</details>
+
+<details>
+	<summary>C</summary>
 
 circle. [Noun] amufa
 
@@ -44,7 +51,10 @@ collection. [Noun] sema
 
 cube. [Noun] anida; From ana (number 8) and ada.
 
-## D
+</details>
+
+<details>
+	<summary>D</summary>
 
 desert. [Noun] PENDING
 
@@ -62,7 +72,10 @@ drink. [Verb] pis
 
 dry. [Adjective] PENDING
 
-## E
+</details>
+
+<details>
+	<summary>E</summary>
 
 effort. [Noun] ifainio -> ifinito
 
@@ -70,7 +83,10 @@ era. [Noun] (age, period, epoch) talue -> telua (talua?) -> taelu (2 YY)
 
 evil. [Adjective] zilo
 
-## F
+</details>
+
+<details>
+	<summary>F</summary>
 
 family. [Noun] semola
 
@@ -84,7 +100,10 @@ forgive. [Verb] pari; From parde and kiri
 
 fridge. [Noun] furigi (loanword), ayoma (ice-cabinet, native)
 
-## G
+</details>
+
+<details>
+	<summary>G</summary>
 
 gas. [Noun] pun
 
@@ -100,7 +119,10 @@ group. [Noun] sema
 
 grouped. [Adjective] semi
 
-## H
+</details>
+
+<details>
+	<summary>H</summary>
 
 he. [Noun, Pronoun] on, ida, amida (differentiation, don't use with "-i")
 
@@ -110,7 +132,10 @@ high. [Adjective] pit, same as "tall"
 
 house. [Noun] weka
 
-## I 
+</details>
+
+<details>
+	<summary>I</summary>
 
 I. [Noun, Pronoun] da (casual), maito (differentiation, formal), sasaz (informal), mu
 
@@ -120,7 +145,10 @@ intellectural. [Noun] uaikni (smart)
 
 it. [Noun, Pronoun] hena, ima
 
-## L
+</details>
+
+<details>
+	<summary>L</summary>
 
 land. [Noun] PENDING
 
@@ -134,7 +162,10 @@ lose. [Verb] pardei
 
 love. [Verb] pulietu (strong passion)
 
-## M
+</details>
+
+<details>
+	<summary>M</summary>
 
 man. [Noun] mela (man, medalian man)
 
@@ -154,7 +185,10 @@ mountain. [Noun] tajima
 
 moving. [Adjective] la
 
-## N
+</details>
+
+<details>
+	<summary>N</summary>
 
 name. [Noun] ia, kənia, nomnia, semolaia, otria
 
@@ -164,13 +198,19 @@ number. [Noun] nanoa (na2no5a1)
 
 no. [Determiner] bukon
 
-## O
+</details>
+
+<details>
+	<summary>O</summary>
 
 open. [Verb] muka (open doors, containers, etc.), nime (open books)
 
 of. [Preposition] ti
 
-## P
+</details>
+
+<details>
+	<summary>P</summary>
 
 people. [Noun] medala (Medalian people)
 
@@ -180,15 +220,24 @@ planet. [Noun] lamuda
 
 precious. [Adjective] mesi
 
-## Q
+</details>
+
+<details>
+	<summary>Q</summary>
 
 queen. [Noun] kun
 
-## R
+</details>
+
+<details>
+	<summary>R</summary>
 
 remember. [Verb] kiramu (more like "recite") 
 
-## S
+</details>
+
+<details>
+	<summary>S</summary>
 
 she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
 
@@ -208,7 +257,10 @@ stink. [Noun] nangmu
 
 stone. [Noun] peda
 
-## T
+</details>
+
+<details>
+	<summary>T</summary>
 
 tall. [Adjective] pit, same as "high"
 
@@ -232,7 +284,10 @@ treasure. [Noun] akmeda
 
 triangle. [Noun] inafa
 
-## W
+</details>
+
+<details>
+	<summary>W</summary>
 
 water. [Noun] ma
 
@@ -244,6 +299,11 @@ woman. [Noun] dela (woman, medalian woman; Notice it's dela not dala)
 
 world. [Noun] ailad
 
-## Y
+</details>
+
+<details>
+	<summary>Y</summary>
 
 you. [Noun, Pronoun] ita/yi, amu (differentiation), nayo (casual), dontaino (dontayino) (formal, respectful, "your honored"), donta (semi-formal, intimate)
+
+</details>
