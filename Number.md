@@ -51,7 +51,25 @@ Medalian people use a hexadecimal numbering system just like ours. Here are the 
 
 ### Counting
 
-Unless a number is enunciated individually, whenever a number is used to describe the quantity of something, a classifier must be put before the noun it describes. A special case is **noun declension** - by removing "a" and add "-i" one converts the word into an adjective and can skip using a quantifier. Though this is less formal. For instance, to say "an apple" one can use either "*uni aipou*" or "*una o ti aipou*". 
+Unless a number is enunciated individually, whenever a number is used to describe the quantity of something, a classifier must be put before the noun it describes. A special case is **noun declension** - by removing "a" and add "-i" one converts the word into an adjective and can skip using a quantifier. Though this is less formal. For instance, to say "an apple" one can use either "*uni aipou*" or "*una o ti aipou*".
+
+**(第“几”位) Adjective/Constituting Number**
+
+
+**10 Basic Digits**
+
+| Digit | Medalian |
+| --- | --- |
+| 0 | (formal) ounani -> ꝍni |
+| 1 | (formal) unani -> uni |
+| 2 | (formal) funani -> fyuni |
+| 3 | (formal) inani - ini |
+| 4 | (formal) enani - eni |
+| 5 | (formal) penani - peni |
+| 6 | (formal) kanani -> kani |
+| 7 | (formal) nanani |
+| 8 | (formal) anani -> ani |
+| 9 | (formal) chunani -> ɕuanni |
 
 Numbers and quantifiers are not needed if a noun follows a verb directly.
 
