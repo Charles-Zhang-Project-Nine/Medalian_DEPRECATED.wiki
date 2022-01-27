@@ -19,7 +19,7 @@
 <!--L-->
 * Land: (English) 音元x1 lηd (CVC); (Chinese) 地 音元x1 di (CV); 1st class.
 <!--M-->
-* Migration: PENDING (Can be: fly+away)
+* Migration: PENDING (Can be: fly+away, or bird+fly)
 * Morning: <!--Old English: morgen; morn (n.) "the first part of the day, the morning,"--> 1st or 2nd class.
 <!--N-->
 <!--O-->
