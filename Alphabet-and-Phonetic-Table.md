@@ -80,7 +80,7 @@ One may understand the following simply as long vs short vowels, but when it com
 | ɘ | -ɘ | _ɘ |
 | i | -i | _i, yi |
 | ʩ | -ʩ | _ʩ |
-| o | -o | _o, wo |
+| o | -o | _o, oo |
 | ơ | -ơ | _ơ |
 | ꝍ | -ꝍ | _ꝍ |
 | u | -u | _u, wu |
