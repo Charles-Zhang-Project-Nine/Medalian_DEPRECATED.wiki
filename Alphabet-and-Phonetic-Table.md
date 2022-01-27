@@ -75,7 +75,7 @@ One may understand the following simply as long vs short vowels, but when it com
 | ɑ | -ɑ (e.g. -uɑ) | _ɑ |
 | e | -e (e.g. -ue) | _e, ee |
 | ζ | -ζ | _ζ |
-| en | -ɜ | _ɜ |
+| ɜ | -ɜ | _ɜ |
 | ə | -ə | _ə |
 | ɘ | -ɘ | _ɘ |
 | i | -i | _i, yi |
