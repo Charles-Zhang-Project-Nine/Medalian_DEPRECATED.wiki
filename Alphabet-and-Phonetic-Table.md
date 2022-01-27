@@ -53,6 +53,7 @@ Below table is for quick copy-paste:
 | en | ɜ | | As in "h/en/ry" |
 | ε | ε/ə | | As in "pip/e/" |
 | εn | ɘ | | As in "恩" or "monut/ain/" |
+| nn | ņ | | Mouth completed closed; Like how you would say "恩" in Chinese when you are lazy to open mouth. |
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯/ʩ | | As in "/in/" |
 | o | o | | As in "/o/ut" |
