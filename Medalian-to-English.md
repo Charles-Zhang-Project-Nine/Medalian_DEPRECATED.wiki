@@ -32,59 +32,59 @@ Doita. [Noun] Medalian Queen {多依塔/天来女王/珺}
 
 ## E
 
-etra/echua: (Noun) lexicographer, people who make dictionaries
+etra/echua. [Noun] lexicographer: people who make dictionaries
 
 ## F
 
-fepulangs (fepulans; 弗普郎斯) fe3pu1lang5s1 fe5pu1langs1: (Noun) Name of the legendary creator of the universe.
+fepulangs {fepulans; 弗普郎斯} (fe3pu1lang5s1 fe5pu1langs1). [Noun]: Name of the legendary creator of the universe.
 
 ## H
 
-hadash: (Noun) The ticks and strokes above and below Medalian script to indicate consonants/vowels, like dagesh in Hebrew.
+hadash. [Noun]: The ticks and strokes above and below Medalian script to indicate consonants/vowels, like dagesh in Hebrew.
 
-hi5 (tonal): (Verb) Start (1-YY form)
+hi5 (tonal). [Verb] Start ¶(1-YY form)
 
-hinaini nanoa ti [phrase]: This much of
+hinaini nanoa ti. [phrase] This much of
 
 ## K
 
-Kaians/Kainians: (Noun) All those people originate from Kai, or sometimes those who are currently born and living on Kai.
+Kaians/Kainians. [Noun]: All those people originate from Kai, or sometimes those who are currently born and living on Kai.
 
-kor: For, towards, give. E.g. Da kor ita sarakiu (from saru) uni putica. I bought a gift for you.
+kor. [???] For, towards, give. "Da kor ita sarakiu (from saru) uni putica. I bought a gift for you."
 
-kuma: (Noun) Machine.
+kuma. [Noun] Machine.
 
 ## L
 
-lafuria/lafurai: (Noun) spouse, love-for-life.
+lafuria/lafurai. [Noun] spouse: love-for-life.
 
 ## M
 
-ma: (Noun) Water.
+ma. [Noun] Water.
 
-mangyon [Phrase]: "manyon wa ... sia?" - Questioning validity of some subject, i.e. is something true? 
+mangyon. [Phrase] "manyon wa ... sia?": Questioning validity of some subject, i.e. is something true? 
 
-Miah (Mia, Mi5a1, 米亚): (Noun) Space-age expeditionary branch of Medalian development, seeking to unite and reach The Seed and broadcast knowledge of the common ancestry.
+Miah {Mia, Mi5a1, 米亚}. [Noun]: Space-age expeditionary branch of Medalian development, seeking to unite and reach The Seed and broadcast knowledge of the common ancestry.
 
-Minbi Eyok: A local form of close combat on Kai, developed by master Min (Ming).
+Minbi Eyok. [Noun]: A local form of close combat on Kai, developed by master Min (Ming).
 
-muma: Eye.
+muma. [Noun] Eye.
 
-mui: Quiet, mute, dumb.
+mui. [Adjective] Quiet, mute, dumb.
 
-mulei: (Noun)
+mulei. [Noun]
 
 ## N
 
-nima: (Noun) Drinks (juice, soft drinks, etc.); "Water" is "ma".
+nima. [Noun] Drinks ¶juice, soft drinks, etc. "Water" is "ma".
 
-nufei: (Noun)
+nufei. [Noun]
 
-numa: (Noun) Punctuation.
+numa. [Noun] Punctuation.
 
 ## P
 
-pis: (Verb) Drink.
+pis. [Verb] Drink.
 
 ## S
 
