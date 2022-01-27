@@ -66,7 +66,7 @@ dry. [Adjective] PENDING
 
 effort. [Noun] ifainio -> ifinito
 
-era. [Noun] (age, period, epoch) talue -> telua
+era. [Noun] (age, period, epoch) talue -> telua (talua?)
 
 evil. [Adjective] zilo
 
