@@ -92,7 +92,7 @@ Samufa/Sasamu. [Noun]: A circular-shaped written Medalian script; Used in religi
 
 sika {ska, syika}:
 
-sarika {sa2ri4ka3}. [Noun] Undertake, project, mission, development plan. E.g. Mu ti sarika (My project).
+sarika {sa2ri4ka3}. [Noun] Undertake, project, mission, development plan. "Mu ti sarika (My project)."
 
 so {so5}. [Phrase]: Is it true? A full version would be (depending on circumstance) - E.g. Mangyon wa o chamdən aita i o ciia nayo sia? (Is what you just said true? `<Questioning> True What You Just Said`)
 
