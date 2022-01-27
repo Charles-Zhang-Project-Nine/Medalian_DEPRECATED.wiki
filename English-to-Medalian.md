@@ -202,6 +202,8 @@ square. [Noun] ikuna
 
 squared, squared-shaped, square-like. [Adjective] ikunai
 
+start. [Verb] ðakutek -> ðakek
+
 stink. [Noun] nangmu
 
 stone. [Noun] peda
