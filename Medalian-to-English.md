@@ -110,4 +110,6 @@ xisaci. [Adjective] broad, large, expansive
 
 ## Y
 
+yi2. [Adverb] About, approximately. "yi2mi4oo5aipou (There are about 13 apples)."
+
 yili {ili}. [Adjective] pretty/fabulous. "ilia!"
