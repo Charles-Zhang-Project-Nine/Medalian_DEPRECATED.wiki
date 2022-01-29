@@ -5,11 +5,13 @@
 <!--A-->
 * Apple: (English) 音元x2 eb(ou); 3rd class. In English it's transferation of "fruit", in Chinese it's transferation of "浮萍", in Medalian it can have transferation of (fruit on) "tree".
 <!--B-->
+* Bizarre: Weird/Strange in a bad way.
 <!--C-->
 <!--D-->
 * Desert: This word is traditionally 2nd class in both English and Chinese - however I see no reason why this can't be 1st class in Medalian. As a 2nd class, when considered from Spanish desierto "thing abandoned", it might be a combination of three words: *"de-" (down, off, away, from among, down from) + "sier" (wanted?) + "to" (thing?)*. As a second class, it can be composed by: "dry" + "land", "sand" + "land" (+"dry"), "thing" + "abandoned", "waterless, treeless region of considerable extent". Transferation: "wasteland, wilderness, barren area, destruction, ruin".
 * Dry: (English) 音元x1 ʒræ (CCV); 1st class.
 <!--E-->
+* Eccentric: Weird/Strange in a good way.
 <!--F-->
 <!--G-->
 <!--H-->
