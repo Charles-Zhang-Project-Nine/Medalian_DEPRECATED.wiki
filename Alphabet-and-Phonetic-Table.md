@@ -154,6 +154,10 @@ yu - yukir
 ə - ədu  
 ζ - ζta  
 
+# Additional Notations
+
+(For complete linguistic study coverage, not necessarily that Medalian uses them) We use “_” to denote quick/abrupt/short sound (as used in French), and use “:” for longer sound (as used in Hebrew, mostly vowels), and use “‘“ for higher tones (flat; as in Medalian).
+
 # Method
 
 Notice that full, formal pronunciation annotation using Medalian alphabet phonetics can be done as illustrated in the below example:
