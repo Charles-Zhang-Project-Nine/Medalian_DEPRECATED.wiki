@@ -24,6 +24,8 @@ chanmui. [Adjective] Eternal, everlasting
 
 ## D
 
+da5. [Noun] Father.
+
 Doita. [Noun] Medalian Queen {多依塔/天来女王/珺}
 
 ## Ə
@@ -48,6 +50,10 @@ hi5 (tonal). [Verb] Start ¶(1-YY form)
 
 hinaini nanoa ti. [phrase] This much of
 
+## I
+
+ime. [Noun] Aunt. -> ima.
+
 ## K
 
 Kaians/Kainians. [Noun]: All those people originate from Kai, or sometimes those who are currently born and living on Kai.
@@ -65,6 +71,8 @@ lafuria/lafurai. [Noun] spouse: love-for-life.
 ma. [Noun] Water.
 
 mangyon. [Phrase] "manyon wa ... sia?": Questioning validity of some subject, i.e. is something true? 
+
+me3'. [Noun] Mother. Use Ume for own use; Use kome for referring to other's mother.
 
 Miah {Mia, Mi5a1, 米亚}. [Noun]: Space-age expeditionary branch of Medalian development, seeking to unite and reach The Seed and broadcast knowledge of the common ancestry.
 
