@@ -56,6 +56,7 @@ Below table is for quick copy-paste:
 | nn | ņ | | Mouth completed closed; Like how you would say "恩" in Chinese when you are lazy to open mouth. |
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯/ʩ | | As in "/in/" |
+| ing | ɪn | | As in "/ing/" |
 | o | o | | As in "/o/ut" |
 | ou | ơ | /ø/? or /œ/? | As in "/o/pen", "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
