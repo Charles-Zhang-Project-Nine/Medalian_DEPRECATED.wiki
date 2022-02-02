@@ -4,7 +4,7 @@ Any change in accent (声调) can be classified as either: 1) Variation in pronu
 
 **5-Tone System**
 
-Each vowel sound in Medalian can produce 5 tones: light-quick tone (1), lower tone (2), default tone (3), higher tone (4), and high pitch tone (5).  
+Each vowel sound in Medalian can produce 5 tones: light-quick tone (1), lower tone (2), default tone (3), higher tone (4), and high pitch tone (5); A sixth tone is sometimes used if necessary using a `3'` (meanings it's flat as 2) denoting a higher tone. Notice 2, 3, 3' together forms a 三音系统 - basic melody of Medalian 格律.
 Using vowel `a` as an example, there are two ways to denote its tone: aipou - a1ipou, a2ipou, a3ipou, a4ipou, a5ipou.  
 Here is another way to use a single symbol to represent the same notation: medala - medala, mêdala, mëdala, médala, mèdala.
 
