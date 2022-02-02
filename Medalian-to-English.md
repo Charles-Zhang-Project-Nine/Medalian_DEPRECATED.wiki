@@ -32,6 +32,8 @@ Doita. [Noun] Medalian Queen {多依塔/天来女王/珺}
 
 ## E
 
+eapsil. [Adjective/Noun] Saudade.
+
 etra/echua. [Noun] lexicographer: people who make dictionaries
 
 ## F
