@@ -58,7 +58,6 @@ Below table is for quick copy-paste:
 | in | ɪ/i̯/ʩ | | As in "/in/" |
 | ing | ɪn | | As in "/ing/" |
 | o | o | /ɔ/ | As in "c/all/" or "/Au/stralia" |
-| au | | /ɔr/ | Basically same as 'o' above but on a different tone; As in "/o/range" or "/o/r" (not even adding a strong 'r' sound) |
 | ow/aw | | /aʊ/ | As in "/o/ut" |
 | ou | ơ | /oʊ/ | As in "/o/pen", "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
@@ -148,7 +147,7 @@ Biliterals are most relevant in written forms.
 **Group 2**
 
 * o: As in Japanese aiueo, English "/Au/stralia"; IPA: /ɔ/.
-* au: As in English "/o/range" or "/o/r"; IPA: /ɔr/. **This is just a lower tone than 'o' above**.
+* au: As in English "/o/range" or "/o/r" (not even adding a strong 'r' sound); IPA: /ɔr/. **This is just a lower tone than 'o' above**.
 * ou: As in "/o/pen", "/oh/" or letter "O"; IPA: /oʊ/?
 * ow/aw: As "/o/ut"; IPA: /aʊ/.
 
