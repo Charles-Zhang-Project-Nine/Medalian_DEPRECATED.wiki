@@ -96,7 +96,7 @@ One may understand the following simply as long vs short vowels, but when it com
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | _ | _ | | Voiceless, used to start a vowel (e.g. "long form" of a vowel). |
-| b | b | | As in "/b/ank" |
+| b | b | | As in "/b/ank"; When used at YY ending, make sure it's aspirated. |
 | c/ci | ç | | As in "菜" |
 | ch | ɕ | | As in "/ch/ance" or "吃" |
 | d | d | | As in "/d/are" |
