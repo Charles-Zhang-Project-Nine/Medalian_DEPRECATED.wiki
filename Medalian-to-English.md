@@ -54,6 +54,10 @@ hinaini nanoa ti. [phrase] This much of
 
 Ids. [Noun] Name of hone planet of Medalian people.
 
+iki (32). [Noun] Water
+
+iki (35). [Noun] Lake (Not yiki25!)
+
 ime. [Noun] Aunt. -> ima.
 
 ## K
@@ -70,9 +74,11 @@ lafuria/lafurai. [Noun] spouse: love-for-life.
 
 ## M
 
-ma. [Noun] Water.
+ma2. [Noun] Water. -> Matter, thing.
 
 mangyon. [Phrase] "manyon wa ... sia?": Questioning validity of some subject, i.e. is something true? 
+
+mazu (32). [Noun] (Unallocated)
 
 me3'. [Noun] Mother. Use Ume for own use; Use kome for referring to other's mother.
 
