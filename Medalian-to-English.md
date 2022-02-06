@@ -72,6 +72,10 @@ kuma. [Noun] Machine.
 
 lafuria/lafurai. [Noun] spouse: love-for-life.
 
+loi 4. [Noun] Sea
+
+loyi 23. [Noun] (Unallocated)
+
 ## M
 
 ma2. [Noun] Water. -> Matter, thing.
