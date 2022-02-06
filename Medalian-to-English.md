@@ -108,6 +108,10 @@ numa. [Noun] Punctuation.
 
 pis. [Verb] Drink.
 
+## R
+
+reơ 5. [Adjective] Freezing, frozen
+
 ## S
 
 Samufa/Sasamu. [Noun]: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
