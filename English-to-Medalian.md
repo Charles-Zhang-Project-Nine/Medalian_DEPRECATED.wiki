@@ -152,7 +152,7 @@ it. [Noun, Pronoun] hena, ima
 <details>
 	<summary>L</summary>
 
-land. [Noun] PENDING
+land. [Noun] art
 
 language. [Noun] paliasa, paliasalu -> palia, palasu, pausu
 
