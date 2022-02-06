@@ -124,6 +124,12 @@ One may understand the following simply as long vs short vowels, but when it com
 
 * Notice in Cantonese they also have gw and kw which is effective gu-(ε) and qu-(ε).
 
+# Special Sound Notations
+
+| Romanization | Syllable | Pronunciation | Note |
+| --- | --- | --- | --- |
+| Eng |  | | 完全鼻音；中文里面可以写成“嗯g”. |
+
 # Biliteral 
 
 Biliterals are most relevant in written forms.
