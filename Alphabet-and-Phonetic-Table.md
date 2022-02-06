@@ -148,7 +148,7 @@ Biliterals are most relevant in written forms.
 **Group 2**
 
 * o: As in Japanese aiueo, English "/Au/stralia"; IPA: /ɔ/.
-* au: As in English "/o/range" or "/o/r"; IPA: /ɔr/.
+* au: As in English "/o/range" or "/o/r"; IPA: /ɔr/. **This is just a lower tone than 'o' above**.
 * ou: As in "/o/pen", "/oh/" or letter "O"; IPA: /oʊ/?
 * ow/aw: As "/o/ut"; IPA: /aʊ/.
 
