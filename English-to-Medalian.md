@@ -183,7 +183,7 @@ Medalian script. [Noun] Xilika, Uensuri
 
 Medalian circular script. [Noun] Samufa
 
-mountain. [Noun] tajima
+mountain. [Noun] tajima -> timjia, ama 23, jia 3
 
 moving. [Adjective] la
 
