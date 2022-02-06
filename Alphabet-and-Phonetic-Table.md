@@ -61,6 +61,7 @@ Below table is for quick copy-paste:
 | ow/aw | | /aʊ/ | As in "/o/ut" |
 | ou | ơ | /oʊ/ | As in "/o/pen", "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
+| uo |  | | As in "/沃/" |
 | rl | ř | | As in "ee/l/" or "mea/l/", notice this sound cannot be pronounced alone and is usually in the form of "iř" (led by "i" sound). |
 | u | u | | As in "c/oo/l" |
 | ui | ⴢ | | As in "/we/" |
@@ -150,6 +151,7 @@ Biliterals are most relevant in written forms.
 * au: As in English "/o/range" or "/o/r" (not even adding a strong 'r' sound); IPA: /ɔr/. **This is just a lower tone than 'o' above**.
 * ou: As in "/o/pen", "/oh/" or letter "O"; IPA: /oʊ/?
 * ow/aw: As "/o/ut"; IPA: /aʊ/.
+* uo: The chinese sound "o" is more like a quick short 'wu' + a accented 'ơ' - because apparently "沃4" is different from simply "wơ", which sounds like "ohh!".
 
 # Alphabetic Order
 
