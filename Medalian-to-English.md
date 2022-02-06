@@ -116,7 +116,7 @@ so {so5}. [Phrase]: Is it true? A full version would be (depending on circumstan
 
 ## T
 
-tim. [Adjective/Noun] A lot, numerous; Large quantities.
+tim. [Adjective/Noun] A lot, numerous; Large quantities. (群、众多）
 
 ## U
 
