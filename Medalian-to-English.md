@@ -52,6 +52,8 @@ hinaini nanoa ti. [phrase] This much of
 
 ## I
 
+Ids. [Noun] Name of hone planet of Medalian people.
+
 ime. [Noun] Aunt. -> ima.
 
 ## K
