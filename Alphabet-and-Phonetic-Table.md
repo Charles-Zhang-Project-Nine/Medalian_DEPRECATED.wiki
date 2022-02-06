@@ -57,9 +57,10 @@ Below table is for quick copy-paste:
 | i | i | | As in "s/ea/" |
 | in | ɪ/i̯/ʩ | | As in "/in/" |
 | ing | ɪn | | As in "/ing/" |
-| o | o | | As in "c/all/" |
-| ou/au | | As in "/o/ut" |
-| ow/aw | ơ | /ø/? or /œ/? | As in "/o/pen", "/oh/" or letter "O" |
+| o | o | /ɔ/ | As in "c/all/" or "/Au/stralia" |
+| au | | /ɔr/ | Basically same as 'o' above but on a different tone; As in "/o/range" or "/o/r" (not even adding a strong 'r' sound) |
+| ow/aw | | /aʊ/ | As in "/o/ut" |
+| ou | ơ | /oʊ/ | As in "/o/pen", "/oh/" or letter "O" |
 | on | ꝍ | | As in "/ohn/", or "oink" without that "i", or as in Chinese "s/ong/ (松)" |
 | rl | ř | | As in "ee/l/" or "mea/l/", notice this sound cannot be pronounced alone and is usually in the form of "iř" (led by "i" sound). |
 | u | u | | As in "c/oo/l" |
@@ -147,7 +148,8 @@ Biliterals are most relevant in written forms.
 **Group 2**
 
 * o: As in Japanese aiueo, English "/Au/stralia"; IPA: /ɔ/.
-* ou/au: As in English "/o/range" or "/o/r"; IPA: /ɔr/.
+* au: As in English "/o/range" or "/o/r"; IPA: /ɔr/.
+* ou: As in "/o/pen", "/oh/" or letter "O"; IPA: /oʊ/?
 * ow/aw: As "/o/ut"; IPA: /aʊ/.
 
 # Alphabetic Order
