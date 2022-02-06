@@ -291,7 +291,7 @@ triangle. [Noun] inafa
 <details>
 	<summary>W</summary>
 
-water. [Noun] ma
+water. [Noun] ma 3, iki 32
 
 what. [Noun] uma
 
