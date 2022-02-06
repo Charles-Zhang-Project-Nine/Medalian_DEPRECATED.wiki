@@ -5,7 +5,7 @@ age. [Noun] muda
 
 air. [Noun] fangpun
 
-a lot. [Adjective] ak (ark), ak-, amu, amu-
+a lot. [Adjective] ak (ark), ak-, amu, amu-, tim
 
 anal. [Adjective] ruri
 
@@ -197,6 +197,8 @@ name. [Noun] ia, kənia, nomnia, semolaia, otria
 new. [Adjective] lai
 
 number. [Noun] nanoa (na2no5a1)
+
+numberous. [Adjective] tim
 
 no. [Determiner] bukon
 
