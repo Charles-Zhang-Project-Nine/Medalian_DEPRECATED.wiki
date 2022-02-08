@@ -1,6 +1,8 @@
 <details>
 	<summary>A</summary>
 
+abandon. [Verb] op
+
 age. [Noun] muda
 
 air. [Noun] fangpun
@@ -35,6 +37,8 @@ bring. [Verb] tolibu
 building. [Noun] meiya, weka
 
 buy. [Verb] saru
+
+by. [Grammatical] keb (Passive tense)
 
 </details>
 
