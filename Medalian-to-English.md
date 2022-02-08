@@ -58,11 +58,15 @@ iki (32). [Noun] Water
 
 iki (35). [Noun] Lake (Not yiki25!)
 
-ime. [Noun] Aunt. -> ima.
+im. [Grammatical] That
+
+(deprecate: require as a single YY) ime. [Noun] Aunt. -> ima.
 
 ## K
 
 Kaians/Kainians. [Noun]: All those people originate from Kai, or sometimes those who are currently born and living on Kai.
+
+keb. [Grammatical] By; Passive tense
 
 kor. [???] For, towards, give. "Da kor ita sarakiu (from saru) uni putica. I bought a gift for you."
 
@@ -103,6 +107,10 @@ nima. [Noun] Drinks ¶juice, soft drinks, etc. "Water" is "ma".
 nufei. [Noun]
 
 numa. [Noun] Punctuation.
+
+## O
+
+op. [Verb] Abandon/Desert.
 
 ## P
 
