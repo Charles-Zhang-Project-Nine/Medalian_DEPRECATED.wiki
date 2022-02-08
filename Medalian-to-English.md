@@ -10,9 +10,11 @@ ada. [Noun] Solid
 
 adama. [Noun] Solid drinks
 
+ah {a}. [Exclamation] "Ah!": Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
+
 aita. [Determiner] What
 
-ah {a}. [Exclamation] "Ah!": Used to express a range of emotions including surprise, pleasure, sympathy, and realization.
+ang. [Noun] Multiplication (expression)
 
 ## C
 
