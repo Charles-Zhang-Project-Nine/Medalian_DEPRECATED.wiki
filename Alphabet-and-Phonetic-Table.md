@@ -131,6 +131,7 @@ One may understand the following simply as long vs short vowels, but when it com
 | Romanization | Syllable | Pronunciation | Note |
 | --- | --- | --- | --- |
 | Eng |  | | 完全鼻音；中文里面可以写成“嗯g”. |
+| al | | | Not "all" but more like "a-aw" but quicker. |
 
 # Biliteral 
 
