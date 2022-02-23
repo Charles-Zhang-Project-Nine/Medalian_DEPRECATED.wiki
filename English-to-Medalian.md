@@ -64,6 +64,8 @@ desert. [Noun] PENDING
 
 devil. [Noun] zimu; From zilo.
 
+destiny[Noun] #NewScheme ins
+
 die. [Verb] ("Stop-Existing"; In Medalian culture, there is no after-life; People cherish the living)
 
 distant. [Adjective] osmai
@@ -93,6 +95,8 @@ evil. [Adjective] zilo
 	<summary>F</summary>
 
 family. [Noun] semola
+
+fate. [Noun] #NewScheme ins
 
 fight. [Noun] eika
 
