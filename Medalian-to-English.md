@@ -64,6 +64,10 @@ im. [Grammatical] That
 
 (deprecate: require as a single YY) ime. [Noun] Aunt. -> ima.
 
+ins. [Noun] #NewScheme Personality.
+
+iv. [Verb] #NewScheme Make, created.
+
 ## K
 
 Kaians/Kainians. [Noun]: All those people originate from Kai, or sometimes those who are currently born and living on Kai.
@@ -116,6 +120,8 @@ op. [Verb] Abandon/Desert.
 
 ## P
 
+pag. [Noun] #NewScheme Environment
+
 pis. [Verb] Drink.
 
 ## R
@@ -135,6 +141,8 @@ so {so5}. [Phrase]: Is it true? A full version would be (depending on circumstan
 ## T
 
 tim. [Adjective/Noun] A lot, numerous; Large quantities. (群、众多）
+
+tro. [Noun] #NewScheme Fate, Destiny.
 
 ## U
 
