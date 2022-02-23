@@ -53,6 +53,8 @@ cold. [Adjective] freti
 
 collection. [Noun] sema
 
+create. [Noun] #NewScheme iv
+
 cube. [Noun] anida; From ana (number 8) and ada.
 
 </details>
@@ -84,6 +86,8 @@ dry. [Adjective] PENDING
 	<summary>E</summary>
 
 effort. [Noun] ifainio -> ifinito
+
+environment. [Noun] #NewScheme pag
 
 era. [Noun] (age, period, epoch) talue -> telua (talua?) -> taelu (2 YY)
 
@@ -176,6 +180,8 @@ love. [Verb] pulietu (strong passion)
 
 <details>
 	<summary>M</summary>
+
+make. [Noun] #NewScheme iv
 
 man. [Noun] mela (man, medalian man)
 
