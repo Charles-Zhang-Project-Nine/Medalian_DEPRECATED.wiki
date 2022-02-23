@@ -4,7 +4,13 @@ For a long time (65KYA to 45KYA) the Medalian language didn't have a systematic 
 
 Some 20K years later, when the first Queen of Medala **Ora Busa Lika** started in the town of **Pouma**, she initiated and her followers used a new modified form of writing that simplified earlier Konralika Court scripts <!--Konralika or Abahutania course?-->. That's the foundation of modern Medalian Scripts we have now. The new script system is called **Xilika**.
 
-There are a few variations of Medalian scripts, or different fonts, that can be used on different medium and by using somewhat different writing formats - notable example being the circular writing style used for decorative elements, and a more unrestrained writing style that looks like wild scribbles.
+There are a few variations of Medalian scripts, or different fonts, that can be used on different medium and by using somewhat different writing formats - notable example being **the circular writing style used for decorative elements**, and a more unrestrained writing style that looks like **wild scribbles**.
+
+Scripts of Medalian:
+
+1. Major Types: Xilika (), ???, (Phenom Alphabet) <!--It's necessary for Medalians to have their own Phenom alphabet, which is almost 1-1 mapping to our own [[Alphabet and Phonetic Table]], but in their own alphabet symbols, like how Taiwan represent Chinese sounds with [Tong Yong Pin Yin](https://en.wikipedia.org/wiki/Tongyong_Pinyin)-->
+2. Typography Types: (the circular writing style used for decorative elements), (wild scribbles), (Chinese/Korean letter like word-making system; Notice per Root table, all those glyphs are originally sound-based: whatever component-wise connections are established during glyph creation time)
+3. Romanization/Localized Transliteration: English Alphabet
 
 ## Xilika (西里卡文)
 
