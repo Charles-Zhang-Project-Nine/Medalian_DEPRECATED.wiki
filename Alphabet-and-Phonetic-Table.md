@@ -105,7 +105,8 @@ One may understand the following simply as long vs short vowels, but when it com
 | dg | ʒ | | As in "fri/dg/e" |
 | g | g | | As in "/g/as" |
 | h | h | | As in "/h/elp" |
-| l| l | | As in "/l/and" |
+| j | j | | As in "/j/uice" or "/ji/a 家" |
+| l | l | | As in "/l/and" |
 | k | k | | As in "/c/an" |
 | m | m | /m/ | As in "/m/other" |
 | n | n | | As in "/N/ame" |
