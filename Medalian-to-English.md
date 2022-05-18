@@ -144,11 +144,13 @@ ri. [Verb] Write.
 
 Samufa/Sasamu. [Noun]: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
-si. [Verb] Speak.
+sarika {sa2ri4ka3}. [Noun] Undertake, project, mission, development plan. "Mu ti sarika (My project)."
+
+se. [Verb] Speak.
+
+seri. [Noun] Remark/Comment/Note.
 
 sika {ska, syika}:
-
-sarika {sa2ri4ka3}. [Noun] Undertake, project, mission, development plan. "Mu ti sarika (My project)."
 
 so {so5}. [Phrase]: Is it true? A full version would be (depending on circumstance) - E.g. Mangyon wa o chamdən aita i o ciia nayo sia? (Is what you just said true? `<Questioning> True What You Just Said`)
 
