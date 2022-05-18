@@ -3,6 +3,8 @@
 
 abandon. [Verb] op
 
+according to. [Prep] el; About
+
 age. [Noun] muda
 
 air. [Noun] fangpun
