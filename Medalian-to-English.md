@@ -90,6 +90,8 @@ kuma. [Noun] Machine.
 
 ## L
 
+la. [Noun] People (in general)
+
 lafuria/lafurai. [Noun] spouse: love-for-life.
 
 loi 4. [Noun] Sea
@@ -105,6 +107,8 @@ mangyon. [Phrase] "manyon wa ... sia?": Questioning validity of some subject, i.
 mazu (32). [Noun] (Unallocated)
 
 me3'. [Noun] Mother. Use Ume for own use; Use kome for referring to other's mother.
+
+medala. [Noun] (Specifically) Medalian people.
 
 Miah {Mia, Mi5a1, 米亚}. [Noun]: Space-age expeditionary branch of Medalian development, seeking to unite and reach The Seed and broadcast knowledge of the common ancestry.
 
