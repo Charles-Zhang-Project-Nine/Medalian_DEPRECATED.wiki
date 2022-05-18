@@ -201,6 +201,8 @@ Medalian circular script. [Noun] Samufa
 
 mountain. [Noun] tajima -> timjia, ama 23, jia 3
 
+most. [Adjective/Grammatical] vu
+
 moving. [Adjective] la
 
 </details>
