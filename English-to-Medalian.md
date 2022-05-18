@@ -240,7 +240,7 @@ of. [Preposition] ti
 <details>
 	<summary>P</summary>
 
-people. [Noun] medala (Medalian people)
+people. [Noun] la (general referring to people/person); medala (Medalian people)
 
 person. [Noun] hasa (individual)
 
