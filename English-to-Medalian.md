@@ -5,6 +5,8 @@ abandon. [Verb] op
 
 according to. [Prep] el; About
 
+activity. [Noun] ect
+
 age. [Noun] muda
 
 air. [Noun] fangpun
@@ -93,6 +95,8 @@ environment. [Noun] #NewScheme pag
 
 era. [Noun] (age, period, epoch) talue -> telua (talua?) -> taelu (2 YY)
 
+event. [Noun] Ecta
+
 evil. [Adjective] zilo
 
 </details>
@@ -139,6 +143,8 @@ grouped. [Adjective] semi
 
 <details>
 	<summary>H</summary>
+
+happen. [Verb] ec
 
 he. [Noun, Pronoun] on, ida, amida (differentiation, don't use with "-i")
 
