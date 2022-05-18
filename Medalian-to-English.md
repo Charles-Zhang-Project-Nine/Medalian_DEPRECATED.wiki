@@ -72,6 +72,8 @@ im. [Grammatical] That
 
 ins. [Noun] #NewScheme Personality.
 
+ita. [Noun] Art.
+
 iv. [Verb] #NewScheme Make, created.
 
 ## J
