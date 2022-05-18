@@ -176,7 +176,7 @@ liquid. [Noun] ama
 
 lose. [Verb] pardei
 
-love. [Verb] pulietu (strong passion)
+love. [Verb] pulietu (strong passion); sev
 
 </details>
 
