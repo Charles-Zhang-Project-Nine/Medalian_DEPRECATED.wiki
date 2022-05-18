@@ -138,11 +138,13 @@ pis. [Verb] Drink.
 
 reơ 5. [Adjective] Freezing, frozen
 
+ri. [Verb] Write.
+
 ## S
 
 Samufa/Sasamu. [Noun]: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
-si. [Verb] Write.
+si. [Verb] Speak.
 
 sika {ska, syika}:
 
