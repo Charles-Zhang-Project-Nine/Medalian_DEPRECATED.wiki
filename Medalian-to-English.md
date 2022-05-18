@@ -156,6 +156,8 @@ ufang
 
 ## V
 
+vu. [Adjective/Grammatical] Most-
+
 ## W
 
 ## X
