@@ -19,6 +19,8 @@ animal. [Noun] lala
 
 anus. [Noun] ru, rura
 
+art. [Noun] ita
+
 ass. [Noun] nangka
 
 </details>
