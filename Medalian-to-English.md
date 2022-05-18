@@ -68,6 +68,10 @@ ins. [Noun] #NewScheme Personality.
 
 iv. [Verb] #NewScheme Make, created.
 
+## J
+
+ja. [Adj.] New
+
 ## K
 
 Kaians/Kainians. [Noun]: All those people originate from Kai, or sometimes those who are currently born and living on Kai.
