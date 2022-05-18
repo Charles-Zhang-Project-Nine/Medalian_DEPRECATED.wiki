@@ -260,7 +260,7 @@ queen. [Noun] kun
 <details>
 	<summary>R</summary>
 
-remark. [Verb] siri
+remark. [Verb] seri
 
 remember. [Verb] kiramu (more like "recite") 
 
@@ -273,7 +273,7 @@ she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
 
 solid. [Noun] ada
 
-speak. [Verb] ciia (ci-i-a); si
+speak. [Verb] ciia (ci-i-a); se
 
 sphere. [Noun] amuda
 
