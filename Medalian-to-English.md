@@ -142,6 +142,8 @@ reơ 5. [Adjective] Freezing, frozen
 
 Samufa/Sasamu. [Noun]: A circular-shaped written Medalian script; Used in religious, decorative, and classical contexts.
 
+si. [Verb] Write.
+
 sika {ska, syika}:
 
 sarika {sa2ri4ka3}. [Noun] Undertake, project, mission, development plan. "Mu ti sarika (My project)."
