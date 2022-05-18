@@ -260,6 +260,8 @@ queen. [Noun] kun
 <details>
 	<summary>R</summary>
 
+remark. [Verb] siri
+
 remember. [Verb] kiramu (more like "recite") 
 
 </details>
