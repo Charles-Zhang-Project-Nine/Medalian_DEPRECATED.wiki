@@ -271,7 +271,7 @@ she. [Noun, Pronoun] el, ila, amila (differentiation, don't use with "-i")
 
 solid. [Noun] ada
 
-speak. [Verb] ciia (ci-i-a)
+speak. [Verb] ciia (ci-i-a); si
 
 sphere. [Noun] amuda
 
@@ -326,6 +326,8 @@ wind. [Noun] fula, hafusa
 woman. [Noun] dela (woman, medalian woman; Notice it's dela not dala)
 
 world. [Noun] ailad
+
+write. [Verb] ri
 
 </details>
 
