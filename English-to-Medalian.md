@@ -53,6 +53,8 @@ by. [Grammatical] keb (Passive tense)
 <details>
 	<summary>C</summary>
 
+city. [Noun] ta
+
 circle. [Noun] amufa
 
 clock. [Noun] uma
@@ -170,6 +172,18 @@ intellect. [Noun] uaik-, uaika
 intellectural. [Noun] uaikni (smart)
 
 it. [Noun, Pronoun] hena, ima
+
+</details>
+
+<details>
+	<summary>J</summary>
+
+</details>
+
+<details>
+	<summary>K</summary>
+
+king. [Noun] sark
 
 </details>
 
