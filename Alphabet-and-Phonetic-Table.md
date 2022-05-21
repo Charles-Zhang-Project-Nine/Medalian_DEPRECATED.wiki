@@ -48,6 +48,7 @@ Below table is for quick copy-paste:
 | ai | æ | | As in "/ey/e"; Not the same as "a-i"; Similar to (but not exactly the same) capital letter "I" |
 | an | η | | As in "/an/"|
 | ang | ɑ | | As in "nu/an/ce" or "s/un/"| 
+| ar/a: | ɒ/ä/ɻ/ʁ | ɑɹ | As in "c/ar/" or "/ar/thur" |
 | e | e | | As in "m/e/lon" |
 | ei | ζ | /eɪ/ | As in "h/ay/" |
 | en | ɜ | | As in "h/en/ry" |
